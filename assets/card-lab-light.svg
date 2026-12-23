@@ -15,8 +15,8 @@
     <rect x="0" y="0" width="590" height="235" fill="url(#cardLabGlow)"/>
 
     <!-- Left Content Column -->
-    <rect x="24" y="24" width="26" height="3.2" rx="1.6" fill="#00753e"/>
-    <text x="58" y="29" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" letter-spacing="0.75" fill="#00753e">FROM-SCRATCH LAB &#183; STAGED REVIEW</text>
+    <circle cx="28" cy="25.5" r="3.4" fill="#00753e"/>
+    <text x="40" y="29" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" letter-spacing="0.75" fill="#00753e">FROM-SCRATCH LAB &#183; STAGED REVIEW</text>
 
     <text x="24" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.45" fill="#171717">ML Systems Lab</text>
 

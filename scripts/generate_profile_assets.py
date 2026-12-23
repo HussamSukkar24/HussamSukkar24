@@ -408,7 +408,7 @@ def render_focus_bento_svg(theme: ThemeTokens) -> str:
         parts.append(
             f'''  <g transform="translate({cx}, 8)">
     <rect x="0.5" y="0.5" width="{card_w - 1}" height="{card_h - 1}" rx="14" fill="{bg}" stroke="{stroke}" stroke-width="1.15"/>
-{glow_rect}    <rect x="20" y="18" width="32" height="3.5" rx="1.75" fill="{accent}"/>
+{glow_rect}    <rect x="20" y="16" width="9" height="9" rx="2.5" fill="{accent}"/>
     <text x="{card_w - 20}" y="23" text-anchor="end" font-family="{FONT_MONO}" font-size="10" font-weight="700" fill="{theme.muted}">{num}</text>
     <text x="20" y="46" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="{theme.muted}">{_xml_text(eyebrow)}</text>
     <text x="20" y="80" font-family="{FONT_SANS}" font-size="21.5" font-weight="800" letter-spacing="-0.45" fill="{title_colour}">{_xml_text(title)}</text>
@@ -519,8 +519,8 @@ def _render_project_card_shell(
     <rect x="0" y="0" width="590" height="235" fill="url(#{card_id}Glow)"/>
 
     <!-- Left Content Column -->
-    <rect x="24" y="24" width="26" height="3.2" rx="1.6" fill="{accent}"/>
-    <text x="58" y="29" font-family="{FONT_MONO}" font-size="9.8" font-weight="700" letter-spacing="0.75" fill="{accent}">{_xml_text(eyebrow)}</text>
+    <circle cx="28" cy="25.5" r="3.4" fill="{accent}"/>
+    <text x="40" y="29" font-family="{FONT_MONO}" font-size="9.8" font-weight="700" letter-spacing="0.75" fill="{accent}">{_xml_text(eyebrow)}</text>
 
     <text x="24" y="68" font-family="{FONT_SANS}" font-size="22" font-weight="800" letter-spacing="-0.45" fill="{theme.ink}">{_xml_text(title)}</text>
 

@@ -124,6 +124,9 @@ def test_zero_em_dashes_and_zero_privacy_or_path_leaks() -> None:
     for path in _iter_repo_text_files():
         content = path.read_text(encoding="utf-8")
         assert "\u2014" not in content, f"Em dash found in {path.relative_to(REPO_ROOT)}"
+        assert "\u2013" not in content, f"En dash found in {path.relative_to(REPO_ROOT)}"
+        if path.suffix.lower() in {".md", ".svg"}:
+            assert " - " not in content, f"Spaced dash found in {path.relative_to(REPO_ROOT)}"
         assert not email_re.search(content), f"Email-like string found in {path}"
         assert not win_path_re.search(content), f"Local Windows path found in {path}"
         assert not phone_re.search(content), f"Phone-like pattern found in {path}"
