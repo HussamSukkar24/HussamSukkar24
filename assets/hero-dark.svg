@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Hussam Sukkar AI Systems and ML Engineer Hero Banner">
+  <defs>
+    <pattern id="heroDotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#2c2c2c" opacity="0.72"/>
+    </pattern>
+    <radialGradient id="heroEmeraldGlow" cx="84%" cy="16%" r="50%">
+      <stop offset="0%" stop-color="#1fc16b" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1fc16b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="heroCyanGlow" cx="10%" cy="92%" r="44%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="signalGrad" gradientUnits="userSpaceOnUse" x1="780" y1="0" x2="1048" y2="0">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#1fc16b" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="signalGradViolet" gradientUnits="userSpaceOnUse" x1="780" y1="0" x2="1048" y2="0">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.75"/>
+      <stop offset="55%" stop-color="#a855f7" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#1fc16b" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="heroClip">
+      <rect x="1" y="1" width="1198" height="338" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes statusPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes haloPulse {
+      0%, 100% { opacity: 0.32; }
+      50% { opacity: 0.08; }
+    }
+    @keyframes signalFlow {
+      from { stroke-dashoffset: 48; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes nodeBreath {
+      0%, 100% { opacity: 0.96; }
+      50% { opacity: 0.68; }
+    }
+    .status-dot {
+      animation: statusPulse 2.4s ease-in-out infinite;
+    }
+    .status-halo {
+      animation: haloPulse 2.4s ease-in-out infinite;
+    }
+    .signal-fast {
+      stroke-dasharray: 8 16;
+      animation: signalFlow 2.2s linear infinite;
+    }
+    .signal-mid {
+      stroke-dasharray: 10 12;
+      animation: signalFlow 2.6s linear infinite;
+    }
+    .signal-slow {
+      stroke-dasharray: 6 18;
+      animation: signalFlow 3.3s linear infinite;
+    }
+    .node-pulse {
+      animation: nodeBreath 3.4s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .status-dot, .status-halo, .signal-fast, .signal-mid, .signal-slow, .node-pulse {
+        animation: none;
+      }
+    }
+  </style>
+
+  <g clip-path="url(#heroClip)">
+    <rect x="0" y="0" width="1200" height="340" fill="#161616"/>
+    <rect x="0" y="0" width="1200" height="340" fill="url(#heroDotGrid)"/>
+    <rect x="0" y="0" width="1200" height="340" fill="url(#heroEmeraldGlow)"/>
+    <rect x="0" y="0" width="1200" height="340" fill="url(#heroCyanGlow)"/>
+
+    <!-- Left Editorial Column -->
+    <rect x="44" y="34" width="398" height="28" rx="14" fill="#162d21" stroke="#18492f" stroke-width="1"/>
+    <circle cx="62" cy="48" r="6.5" fill="#1fc16b" class="status-halo"/>
+    <circle cx="62" cy="48" r="3.4" fill="#1fc16b" class="status-dot"/>
+    <text x="76" y="52" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#1fc16b">MSC AI &#183; UNIVERSITY OF SURREY &#183; LONDON / SURREY, UK</text>
+
+    <text x="44" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.0" fill="#f5f5f5">Hussam Sukkar</text>
+    <text x="44" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.5" fill="#1fc16b">AI Systems &amp; ML Engineer</text>
+
+    <text x="44" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#a3a3a3">Building and evaluating LLM systems, GPU kernels, and</text>
+    <text x="44" y="229" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#a3a3a3">generative models from first principles.</text>
+
+    <!-- Studio Chips -->
+    <rect x="44" y="268" width="144" height="34" rx="9" fill="#1c1c1c" stroke="#2a2a2a" stroke-width="1"/>
+    <circle cx="60" cy="285" r="3" fill="#1fc16b"/>
+    <text x="71" y="289" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#f5f5f5">PyTorch &amp; Triton</text>
+
+    <rect x="200" y="268" width="192" height="34" rx="9" fill="#1c1c1c" stroke="#2a2a2a" stroke-width="1"/>
+    <circle cx="216" cy="285" r="3" fill="#06b6d4"/>
+    <text x="227" y="289" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#f5f5f5">LLM Evals &amp; Red-Teaming</text>
+
+    <rect x="404" y="268" width="184" height="34" rx="9" fill="#162d21" stroke="#18492f" stroke-width="1"/>
+    <circle cx="420" cy="285" r="3" fill="#1fc16b"/>
+    <text x="431" y="289" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#1fc16b">Open to AI / ML Roles</text>
+
+    <!-- Right Systems Architecture & Signal-Flow Studio Card -->
+    <rect x="664" y="26" width="508" height="288" rx="14" fill="#1c1c1c" stroke="#2a2a2a" stroke-width="1.1"/>
+    <text x="684" y="51" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.65" fill="#737373">SYSTEMS ARCHITECTURE &#183; FIRST-PRINCIPLES ML</text>
+    <rect x="1078" y="36" width="76" height="22" rx="11" fill="#162d21" stroke="#18492f" stroke-width="1"/>
+    <text x="1116" y="50.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#1fc16b">ACTIVE</text>
+    <line x1="680" y1="66" x2="1156" y2="66" stroke="#2a2a2a" stroke-width="0.9"/>
+
+    <!-- Base Signal Paths (Static Guides) -->
+    <path d="M 780 120 C 804 120, 804 102, 830 102" fill="none" stroke="#2a2a2a" stroke-width="1.4"/>
+    <path d="M 780 120 C 806 120, 806 150, 830 150" fill="none" stroke="#2a2a2a" stroke-width="1.4"/>
+    <path d="M 780 184 C 806 184, 806 150, 830 150" fill="none" stroke="#2a2a2a" stroke-width="1.4"/>
+    <path d="M 780 184 C 804 184, 804 198, 830 198" fill="none" stroke="#2a2a2a" stroke-width="1.4"/>
+
+    <path d="M 998 102 C 1024 102, 1024 134, 1048 134" fill="none" stroke="#2a2a2a" stroke-width="1.4"/>
+    <path d="M 998 150 L 1048 150" fill="none" stroke="#2a2a2a" stroke-width="1.4"/>
+    <path d="M 998 198 C 1024 198, 1024 166, 1048 166" fill="none" stroke="#2a2a2a" stroke-width="1.4"/>
+
+    <!-- Animated Signal Pulses -->
+    <path d="M 780 120 C 804 120, 804 102, 830 102" fill="none" stroke="url(#signalGrad)" stroke-width="1.8" stroke-linecap="round" class="signal-fast"/>
+    <path d="M 780 120 C 806 120, 806 150, 830 150" fill="none" stroke="url(#signalGrad)" stroke-width="1.6" stroke-linecap="round" class="signal-mid"/>
+    <path d="M 780 184 C 806 184, 806 150, 830 150" fill="none" stroke="url(#signalGrad)" stroke-width="1.6" stroke-linecap="round" class="signal-slow"/>
+    <path d="M 780 184 C 804 184, 804 198, 830 198" fill="none" stroke="url(#signalGradViolet)" stroke-width="1.8" stroke-linecap="round" class="signal-mid"/>
+
+    <path d="M 998 102 C 1024 102, 1024 134, 1048 134" fill="none" stroke="url(#signalGrad)" stroke-width="1.9" stroke-linecap="round" class="signal-fast"/>
+    <path d="M 998 150 L 1048 150" fill="none" stroke="url(#signalGrad)" stroke-width="1.9" stroke-linecap="round" class="signal-mid"/>
+    <path d="M 998 198 C 1024 198, 1024 166, 1048 166" fill="none" stroke="url(#signalGradViolet)" stroke-width="1.9" stroke-linecap="round" class="signal-slow"/>
+
+    <!-- Stage 1: Input / Noise Nodes -->
+    <rect x="684" y="98" width="96" height="44" rx="9" fill="#161616" stroke="#2a2a2a" stroke-width="1"/>
+    <circle cx="698" cy="113" r="3" fill="#3b82f6"/>
+    <text x="708" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#f5f5f5">Prompts</text>
+    <text x="696" y="133" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#737373">tokens / ctx</text>
+
+    <rect x="684" y="162" width="96" height="44" rx="9" fill="#161616" stroke="#2a2a2a" stroke-width="1"/>
+    <circle cx="698" cy="177" r="3" fill="#06b6d4"/>
+    <text x="708" y="181" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#f5f5f5">Noise x0</text>
+    <text x="696" y="197" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#737373">N(0, I) grid</text>
+
+    <!-- Stage 2: Core Systems Modules -->
+    <rect x="830" y="84" width="168" height="36" rx="8" fill="#161616" stroke="#18492f" stroke-width="1.1"/>
+    <rect x="840" y="93" width="3.5" height="18" rx="1.75" fill="#1fc16b"/>
+    <text x="852" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#f5f5f5">Tiled Kernels</text>
+    <text x="852" y="113" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#a3a3a3">Triton &#183; FlashAttn</text>
+    <circle cx="984" cy="102" r="3" fill="#1fc16b" class="node-pulse"/>
+
+    <rect x="830" y="132" width="168" height="36" rx="8" fill="#161616" stroke="#2a2a2a" stroke-width="1"/>
+    <rect x="840" y="141" width="3.5" height="18" rx="1.75" fill="#06b6d4"/>
+    <text x="852" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#f5f5f5">Flow ODEs</text>
+    <text x="852" y="161" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#a3a3a3">DDPM &#183; 2-RF Reflow</text>
+    <circle cx="984" cy="150" r="3" fill="#06b6d4" class="node-pulse"/>
+
+    <rect x="830" y="180" width="168" height="36" rx="8" fill="#161616" stroke="#2a2a2a" stroke-width="1"/>
+    <rect x="840" y="189" width="3.5" height="18" rx="1.75" fill="#a855f7"/>
+    <text x="852" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#f5f5f5">LLM Evals</text>
+    <text x="852" y="209" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#a3a3a3">AFIM &#183; Cited RAG</text>
+    <circle cx="984" cy="198" r="3" fill="#a855f7" class="node-pulse"/>
+
+    <!-- Stage 3: Verified Systems Output Node -->
+    <rect x="1048" y="108" width="106" height="84" rx="12" fill="#162d21" stroke="#18492f" stroke-width="1.2"/>
+    <circle cx="1101" cy="133" r="11" fill="#1fc16b" opacity="0.16"/>
+    <path d="M 1095.5 133 L 1099.5 137 L 1107 129" fill="none" stroke="#1fc16b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1101" y="162" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1fc16b">Verified</text>
+    <text x="1101" y="178" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#f5f5f5">Systems</text>
+
+    <!-- Stage Labels -->
+    <text x="732" y="232" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#737373">Input / Noise</text>
+    <text x="914" y="232" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#737373">Kernels &#183; ODEs &#183; Evals</text>
+    <text x="1101" y="232" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#1fc16b">Verified Systems</text>
+
+    <!-- Bottom Telemetry Micro-Bars -->
+    <line x1="680" y1="248" x2="1156" y2="248" stroke="#2a2a2a" stroke-width="0.9"/>
+
+    <text x="684" y="269" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" letter-spacing="0.5" fill="#737373">SRAM TILING</text>
+    <text x="822" y="269" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#1fc16b">O(N)</text>
+    <rect x="684" y="278" width="138" height="5.5" rx="2.75" fill="#262626"/>
+    <rect x="684" y="278" width="122" height="5.5" rx="2.75" fill="#1fc16b"/>
+
+    <text x="848" y="269" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" letter-spacing="0.5" fill="#737373">GROUNDING</text>
+    <text x="986" y="269" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#06b6d4">CITED</text>
+    <rect x="848" y="278" width="138" height="5.5" rx="2.75" fill="#262626"/>
+    <rect x="848" y="278" width="128" height="5.5" rx="2.75" fill="#06b6d4"/>
+
+    <text x="1012" y="269" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" letter-spacing="0.5" fill="#737373">DETERMINISM</text>
+    <text x="1154" y="269" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#a855f7">CI</text>
+    <rect x="1012" y="278" width="142" height="5.5" rx="2.75" fill="#262626"/>
+    <rect x="1012" y="278" width="136" height="5.5" rx="2.75" fill="#a855f7"/>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="338" rx="18" fill="none" stroke="#2a2a2a" stroke-width="1.2"/>
+</svg>
