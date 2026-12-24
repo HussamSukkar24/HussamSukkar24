@@ -1,83 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 235" width="590" height="235" role="img" aria-label="Identity-Specific Face Generation Project Card">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 262" width="590" height="262" role="img" aria-label="Identity-Specific Face Generation Project Card">
   <defs>
     <radialGradient id="cardFacegenGlow" cx="92%" cy="10%" r="58%">
       <stop offset="0%" stop-color="#a855f7" stop-opacity="0.11"/>
       <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="cardFacegenClip">
-      <rect x="1" y="1" width="588" height="233" rx="16"/>
+      <rect x="1" y="1" width="588" height="260" rx="16"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#cardFacegenClip)">
-    <rect x="0" y="0" width="590" height="235" fill="#161616"/>
-    <rect x="0" y="0" width="590" height="235" fill="url(#cardFacegenGlow)"/>
+    <rect x="0" y="0" width="590" height="262" fill="#161616"/>
+    <rect x="0" y="0" width="590" height="262" fill="url(#cardFacegenGlow)"/>
 
     <!-- Left Content Column -->
-    <circle cx="28" cy="25.5" r="3.4" fill="#a855f7"/>
-    <text x="40" y="29" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" letter-spacing="0.75" fill="#a855f7">GENERATIVE VISION &#183; DIFFUSION</text>
+    <circle cx="28" cy="27" r="3.6" fill="#a855f7"/>
+    <text x="40" y="31" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.65" fill="#a855f7">GENERATIVE VISION &#183; DIFFUSION</text>
 
-    <text x="24" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.45" fill="#f5f5f5">Identity FaceGen</text>
+    <text x="24" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="800" letter-spacing="-0.45" fill="#f5f5f5">Identity FaceGen</text>
 
-    <text x="24" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#a3a3a3">Identity-specific face generation comparing</text>
-    <text x="24" y="113" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#a3a3a3">LoRA, Textual Inversion, and DreamBooth</text>
-    <text x="24" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#a3a3a3">fine-tuning.</text>
+    <text x="24" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#a3a3a3">Identity-specific face generation comparing</text>
+    <text x="24" y="123" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#a3a3a3">LoRA, Textual Inversion, and DreamBooth</text>
+    <text x="24" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#a3a3a3">fine-tuning.</text>
 
     <!-- Tag Pills -->
-  <rect x="24" y="148" width="67" height="24" rx="6" fill="#1c1c1c" stroke="#2a2a2a" stroke-width="0.95"/>
-  <text x="57.5" y="163.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#a3a3a3">PyTorch</text>
-  <rect x="99" y="148" width="80" height="24" rx="6" fill="#1c1c1c" stroke="#2a2a2a" stroke-width="0.95"/>
-  <text x="139.0" y="163.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#a3a3a3">Diffusion</text>
-  <rect x="187" y="148" width="132" height="24" rx="6" fill="#1c1c1c" stroke="#2a2a2a" stroke-width="0.95"/>
-  <text x="253.0" y="163.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#a3a3a3">LoRA / DreamBooth</text>
+  <rect x="24" y="170" width="72" height="28" rx="7" fill="#1c1c1c" stroke="#2a2a2a" stroke-width="0.95"/>
+  <text x="60.0" y="188.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" fill="#a3a3a3">PyTorch</text>
+  <rect x="104" y="170" width="87" height="28" rx="7" fill="#1c1c1c" stroke="#2a2a2a" stroke-width="0.95"/>
+  <text x="147.5" y="188.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" fill="#a3a3a3">Diffusion</text>
+  <rect x="199" y="170" width="147" height="28" rx="7" fill="#1c1c1c" stroke="#2a2a2a" stroke-width="0.95"/>
+  <text x="272.5" y="188.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" fill="#a3a3a3">LoRA / DreamBooth</text>
 
     <!-- Right Bespoke Mini-Visual Inset -->
-    <rect x="404" y="20" width="164" height="152" rx="12" fill="#1c1c1c" stroke="#2a2a2a" stroke-width="1"/>
-    <text x="418" y="38" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" font-weight="700" letter-spacing="0.6" fill="#737373">LATENT DENOISE + LORA</text>
+    <rect x="404" y="20" width="166" height="178" rx="12" fill="#1c1c1c" stroke="#2a2a2a" stroke-width="1"/>
+    <text x="418" y="40" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" letter-spacing="0.4" fill="#737373">LATENT DENOISE + LORA</text>
 
     <!-- Noise Latent z_T to Identity Latent z_0 -->
-    <rect x="420" y="56" width="10.5" height="10.5" rx="2" fill="#94a3b8" opacity="0.28"/>
-    <rect x="514" y="56" width="10.5" height="10.5" rx="2" fill="#a855f7" opacity="0.18"/>
-    <rect x="433" y="56" width="10.5" height="10.5" rx="2" fill="#94a3b8" opacity="0.72"/>
-    <rect x="527" y="56" width="10.5" height="10.5" rx="2" fill="#a855f7" opacity="0.68"/>
-    <rect x="446" y="56" width="10.5" height="10.5" rx="2" fill="#94a3b8" opacity="0.42"/>
-    <rect x="540" y="56" width="10.5" height="10.5" rx="2" fill="#a855f7" opacity="0.18"/>
-    <rect x="420" y="69" width="10.5" height="10.5" rx="2" fill="#94a3b8" opacity="0.82"/>
-    <rect x="514" y="69" width="10.5" height="10.5" rx="2" fill="#a855f7" opacity="0.62"/>
-    <rect x="433" y="69" width="10.5" height="10.5" rx="2" fill="#94a3b8" opacity="0.35"/>
-    <rect x="527" y="69" width="10.5" height="10.5" rx="2" fill="#a855f7" opacity="0.94"/>
-    <rect x="446" y="69" width="10.5" height="10.5" rx="2" fill="#94a3b8" opacity="0.64"/>
-    <rect x="540" y="69" width="10.5" height="10.5" rx="2" fill="#a855f7" opacity="0.62"/>
-    <rect x="420" y="82" width="10.5" height="10.5" rx="2" fill="#94a3b8" opacity="0.50"/>
-    <rect x="514" y="82" width="10.5" height="10.5" rx="2" fill="#a855f7" opacity="0.24"/>
-    <rect x="433" y="82" width="10.5" height="10.5" rx="2" fill="#94a3b8" opacity="0.24"/>
-    <rect x="527" y="82" width="10.5" height="10.5" rx="2" fill="#a855f7" opacity="0.76"/>
-    <rect x="446" y="82" width="10.5" height="10.5" rx="2" fill="#94a3b8" opacity="0.76"/>
-    <rect x="540" y="82" width="10.5" height="10.5" rx="2" fill="#a855f7" opacity="0.24"/>
-    <path d="M 462 74 Q 486 58 509 74" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-dasharray="3 2.5"/>
-    <polygon points="507,70.5 513,74 507,77.5" fill="#a855f7"/>
+    <rect x="420" y="58" width="11.5" height="11.5" rx="2.2" fill="#94a3b8" opacity="0.28"/>
+    <rect x="514" y="58" width="11.5" height="11.5" rx="2.2" fill="#a855f7" opacity="0.18"/>
+    <rect x="434" y="58" width="11.5" height="11.5" rx="2.2" fill="#94a3b8" opacity="0.72"/>
+    <rect x="528" y="58" width="11.5" height="11.5" rx="2.2" fill="#a855f7" opacity="0.68"/>
+    <rect x="448" y="58" width="11.5" height="11.5" rx="2.2" fill="#94a3b8" opacity="0.42"/>
+    <rect x="542" y="58" width="11.5" height="11.5" rx="2.2" fill="#a855f7" opacity="0.18"/>
+    <rect x="420" y="72" width="11.5" height="11.5" rx="2.2" fill="#94a3b8" opacity="0.82"/>
+    <rect x="514" y="72" width="11.5" height="11.5" rx="2.2" fill="#a855f7" opacity="0.62"/>
+    <rect x="434" y="72" width="11.5" height="11.5" rx="2.2" fill="#94a3b8" opacity="0.35"/>
+    <rect x="528" y="72" width="11.5" height="11.5" rx="2.2" fill="#a855f7" opacity="0.94"/>
+    <rect x="448" y="72" width="11.5" height="11.5" rx="2.2" fill="#94a3b8" opacity="0.64"/>
+    <rect x="542" y="72" width="11.5" height="11.5" rx="2.2" fill="#a855f7" opacity="0.62"/>
+    <rect x="420" y="86" width="11.5" height="11.5" rx="2.2" fill="#94a3b8" opacity="0.50"/>
+    <rect x="514" y="86" width="11.5" height="11.5" rx="2.2" fill="#a855f7" opacity="0.24"/>
+    <rect x="434" y="86" width="11.5" height="11.5" rx="2.2" fill="#94a3b8" opacity="0.24"/>
+    <rect x="528" y="86" width="11.5" height="11.5" rx="2.2" fill="#a855f7" opacity="0.76"/>
+    <rect x="448" y="86" width="11.5" height="11.5" rx="2.2" fill="#94a3b8" opacity="0.76"/>
+    <rect x="542" y="86" width="11.5" height="11.5" rx="2.2" fill="#a855f7" opacity="0.24"/>
+    <path d="M 464 78 Q 487 60 509 78" fill="none" stroke="#a855f7" stroke-width="1.7" stroke-dasharray="3 2.5"/>
+    <polygon points="507,74.5 513,78 507,81.5" fill="#a855f7"/>
 
-    <text x="438" y="107" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" fill="#737373">z_T</text>
-    <text x="486" y="107" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" fill="#a855f7">U-Net</text>
-    <text x="532" y="107" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" fill="#f5f5f5">z_0</text>
+    <text x="440" y="118" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#737373">z_T</text>
+    <text x="487" y="118" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#a855f7">U-Net</text>
+    <text x="534" y="118" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#f5f5f5">z_0</text>
 
     <!-- Low-Rank LoRA Adapter Strip -->
-    <rect x="418" y="120" width="136" height="40" rx="8" fill="#161616" stroke="#2a2a2a" stroke-width="0.95"/>
-    <rect x="427" y="130" width="26" height="20" rx="4" fill="#241833" stroke="#a855f7" stroke-width="0.9"/>
-    <text x="440" y="143" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" font-weight="700" fill="#a855f7">A</text>
-    <line x1="455" y1="140" x2="468" y2="140" stroke="#a855f7" stroke-width="1.2"/>
-    <rect x="470" y="133" width="32" height="14" rx="4" fill="#a855f7" opacity="0.22"/>
-    <text x="486" y="143" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" font-weight="700" fill="#a855f7">r=8</text>
-    <line x1="504" y1="140" x2="517" y2="140" stroke="#f43f5e" stroke-width="1.2"/>
-    <rect x="519" y="130" width="26" height="20" rx="4" fill="#241833" stroke="#f43f5e" stroke-width="0.9"/>
-    <text x="532" y="143" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" font-weight="700" fill="#f43f5e">B</text>
+    <rect x="418" y="134" width="138" height="48" rx="8" fill="#161616" stroke="#2a2a2a" stroke-width="0.95"/>
+    <rect x="426" y="146" width="28" height="24" rx="5" fill="#241833" stroke="#a855f7" stroke-width="0.95"/>
+    <text x="440" y="162" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#a855f7">A</text>
+    <line x1="456" y1="158" x2="467" y2="158" stroke="#a855f7" stroke-width="1.3"/>
+    <rect x="469" y="148" width="36" height="20" rx="5" fill="#a855f7" opacity="0.22"/>
+    <text x="487" y="161.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#a855f7">r=8</text>
+    <line x1="507" y1="158" x2="518" y2="158" stroke="#f43f5e" stroke-width="1.3"/>
+    <rect x="520" y="146" width="28" height="24" rx="5" fill="#241833" stroke="#f43f5e" stroke-width="0.95"/>
+    <text x="534" y="162" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#f43f5e">B</text>
 
     <!-- Bottom Footer Bar -->
-    <line x1="24" y1="188" x2="566" y2="188" stroke="#2a2a2a" stroke-width="0.9"/>
-    <text x="24" y="213" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="500" fill="#737373">AML-Group17-FaceGen</text>
-    <text x="566" y="213" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#a855f7">View repository &#8594;</text>
+    <line x1="24" y1="214" x2="566" y2="214" stroke="#2a2a2a" stroke-width="0.9"/>
+    <text x="24" y="242" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="500" fill="#737373">AML-Group17-FaceGen</text>
+    <text x="566" y="242" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#a855f7">View repository &#8594;</text>
   </g>
 
-  <rect x="1" y="1" width="588" height="233" rx="16" fill="none" stroke="#2a2a2a" stroke-width="1.1"/>
+  <rect x="1" y="1" width="588" height="260" rx="16" fill="none" stroke="#2a2a2a" stroke-width="1.1"/>
 </svg>

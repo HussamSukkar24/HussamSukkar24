@@ -15,14 +15,14 @@ if str(SCRIPTS_DIR) not in sys.path:
 import generate_profile_assets as gpa  # noqa: E402
 
 EXPECTED_DIMENSIONS: dict[str, tuple[str, str]] = {
-    "hero": ("1200", "340"),
-    "focus-bento": ("1200", "160"),
-    "card-afim": ("590", "235"),
-    "card-rag": ("590", "235"),
-    "card-facegen": ("590", "235"),
-    "card-flash-attention": ("590", "235"),
-    "stack-matrix": ("1200", "265"),
-    "footer": ("1200", "104"),
+    "hero": ("1200", "356"),
+    "focus-bento": ("1200", "186"),
+    "card-afim": ("590", "262"),
+    "card-rag": ("590", "262"),
+    "card-facegen": ("590", "262"),
+    "card-flash-attention": ("590", "262"),
+    "stack-matrix": ("1200", "304"),
+    "footer": ("1200", "118"),
 }
 
 ALLOWED_EXTERNAL_URLS = {

@@ -12,7 +12,6 @@
     <img src="https://img.shields.io/badge/GitHub-HussamSukkar24-161616?style=flat-square&labelColor=0e0e0e&color=06b6d4" alt="GitHub Profile" />
   </a>
   <img src="https://img.shields.io/badge/MSc_AI-University_of_Surrey-161616?style=flat-square&labelColor=0e0e0e&color=a855f7" alt="MSc AI at University of Surrey" />
-  <img src="https://img.shields.io/badge/Location-London_%2F_UK-161616?style=flat-square&labelColor=0e0e0e&color=1fc16b" alt="London / UK" />
 </p>
 
 <picture>

@@ -137,7 +137,7 @@ def _ensure_pure_ascii_svg(svg: str, label: str) -> str:
 
 
 def render_hero_svg(theme: ThemeTokens) -> str:
-    """Render the 1200x340 animated studio hero banner SVG."""
+    """Render the 1200x356 animated studio hero banner SVG."""
     is_dark = theme.name == "dark"
     panel_fill = theme.inset if is_dark else theme.subpanel
     node_fill = theme.card if is_dark else "#f8faf9"
@@ -147,7 +147,7 @@ def render_hero_svg(theme: ThemeTokens) -> str:
     featured_card_bg = theme.emerald_soft
 
     svg = f'''<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Hussam Sukkar AI Systems and ML Engineer Hero Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 356" width="1200" height="356" role="img" aria-label="Hussam Sukkar AI Systems and ML Engineer Hero Banner">
   <defs>
     <pattern id="heroDotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.05" fill="{theme.dot}" opacity="0.72"/>
@@ -160,18 +160,18 @@ def render_hero_svg(theme: ThemeTokens) -> str:
       <stop offset="0%" stop-color="{theme.cyan}" stop-opacity="{cyan_glow}"/>
       <stop offset="100%" stop-color="{theme.cyan}" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="signalGrad" gradientUnits="userSpaceOnUse" x1="780" y1="0" x2="1048" y2="0">
+    <linearGradient id="signalGrad" gradientUnits="userSpaceOnUse" x1="800" y1="0" x2="1048" y2="0">
       <stop offset="0%" stop-color="{theme.blue}" stop-opacity="0.75"/>
       <stop offset="50%" stop-color="{theme.cyan}" stop-opacity="0.90"/>
       <stop offset="100%" stop-color="{theme.emerald}" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="signalGradViolet" gradientUnits="userSpaceOnUse" x1="780" y1="0" x2="1048" y2="0">
+    <linearGradient id="signalGradViolet" gradientUnits="userSpaceOnUse" x1="800" y1="0" x2="1048" y2="0">
       <stop offset="0%" stop-color="{theme.cyan}" stop-opacity="0.75"/>
       <stop offset="55%" stop-color="{theme.violet}" stop-opacity="0.88"/>
       <stop offset="100%" stop-color="{theme.emerald}" stop-opacity="1"/>
     </linearGradient>
     <clipPath id="heroClip">
-      <rect x="1" y="1" width="1198" height="338" rx="18"/>
+      <rect x="1" y="1" width="1198" height="354" rx="18"/>
     </clipPath>
   </defs>
 
@@ -221,132 +221,132 @@ def render_hero_svg(theme: ThemeTokens) -> str:
   </style>
 
   <g clip-path="url(#heroClip)">
-    <rect x="0" y="0" width="1200" height="340" fill="{theme.card}"/>
-    <rect x="0" y="0" width="1200" height="340" fill="url(#heroDotGrid)"/>
-    <rect x="0" y="0" width="1200" height="340" fill="url(#heroEmeraldGlow)"/>
-    <rect x="0" y="0" width="1200" height="340" fill="url(#heroCyanGlow)"/>
+    <rect x="0" y="0" width="1200" height="356" fill="{theme.card}"/>
+    <rect x="0" y="0" width="1200" height="356" fill="url(#heroDotGrid)"/>
+    <rect x="0" y="0" width="1200" height="356" fill="url(#heroEmeraldGlow)"/>
+    <rect x="0" y="0" width="1200" height="356" fill="url(#heroCyanGlow)"/>
 
     <!-- Left Editorial Column -->
-    <rect x="44" y="34" width="398" height="28" rx="14" fill="{theme.emerald_soft}" stroke="{theme.emerald_border}" stroke-width="1"/>
-    <circle cx="62" cy="48" r="6.5" fill="{theme.emerald}" class="status-halo"/>
-    <circle cx="62" cy="48" r="3.4" fill="{theme.emerald}" class="status-dot"/>
-    <text x="76" y="52" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="{theme.emerald}">{_xml_text("MSC AI \u00b7 UNIVERSITY OF SURREY \u00b7 LONDON / SURREY, UK")}</text>
+    <rect x="38" y="32" width="276" height="32" rx="16" fill="{theme.emerald_soft}" stroke="{theme.emerald_border}" stroke-width="1"/>
+    <circle cx="57" cy="48" r="6.8" fill="{theme.emerald}" class="status-halo"/>
+    <circle cx="57" cy="48" r="3.6" fill="{theme.emerald}" class="status-dot"/>
+    <text x="73" y="52.5" font-family="{FONT_MONO}" font-size="12.5" font-weight="700" letter-spacing="0.6" fill="{theme.emerald}">{_xml_text("MSC AI \u00b7 UNIVERSITY OF SURREY")}</text>
 
-    <text x="44" y="120" font-family="{FONT_SANS}" font-size="44" font-weight="800" letter-spacing="-1.0" fill="{theme.ink}">Hussam Sukkar</text>
-    <text x="44" y="164" font-family="{FONT_SANS}" font-size="28" font-weight="700" letter-spacing="-0.5" fill="{theme.emerald}">{_xml_text("AI Systems & ML Engineer")}</text>
+    <text x="38" y="124" font-family="{FONT_SANS}" font-size="48" font-weight="800" letter-spacing="-1.1" fill="{theme.ink}">Hussam Sukkar</text>
+    <text x="38" y="164" font-family="{FONT_SANS}" font-size="23" font-weight="700" letter-spacing="-0.3" fill="{theme.emerald}">{_xml_text("AI Systems & ML Engineer")}</text>
 
-    <text x="44" y="206" font-family="{FONT_SANS}" font-size="15.5" font-weight="400" fill="{theme.secondary}">Building and evaluating LLM systems, GPU kernels, and</text>
-    <text x="44" y="229" font-family="{FONT_SANS}" font-size="15.5" font-weight="400" fill="{theme.secondary}">generative models from first principles.</text>
+    <text x="38" y="208" font-family="{FONT_SANS}" font-size="16.5" font-weight="400" fill="{theme.secondary}">Building and evaluating LLM systems, GPU kernels, and</text>
+    <text x="38" y="233" font-family="{FONT_SANS}" font-size="16.5" font-weight="400" fill="{theme.secondary}">generative models from first principles.</text>
 
     <!-- Studio Chips -->
-    <rect x="44" y="268" width="144" height="34" rx="9" fill="{chip_fill}" stroke="{theme.border}" stroke-width="1"/>
-    <circle cx="60" cy="285" r="3" fill="{theme.emerald}"/>
-    <text x="71" y="289" font-family="{FONT_MONO}" font-size="11" font-weight="600" fill="{theme.ink}">{_xml_text("PyTorch & Triton")}</text>
+    <rect x="38" y="278" width="158" height="38" rx="10" fill="{chip_fill}" stroke="{theme.border}" stroke-width="1"/>
+    <circle cx="54" cy="297" r="3.2" fill="{theme.emerald}"/>
+    <text x="65" y="301.5" font-family="{FONT_MONO}" font-size="13" font-weight="600" fill="{theme.ink}">{_xml_text("PyTorch & Triton")}</text>
 
-    <rect x="200" y="268" width="192" height="34" rx="9" fill="{chip_fill}" stroke="{theme.border}" stroke-width="1"/>
-    <circle cx="216" cy="285" r="3" fill="{theme.cyan}"/>
-    <text x="227" y="289" font-family="{FONT_MONO}" font-size="11" font-weight="600" fill="{theme.ink}">{_xml_text("LLM Evals & Red-Teaming")}</text>
+    <rect x="206" y="278" width="212" height="38" rx="10" fill="{chip_fill}" stroke="{theme.border}" stroke-width="1"/>
+    <circle cx="222" cy="297" r="3.2" fill="{theme.cyan}"/>
+    <text x="233" y="301.5" font-family="{FONT_MONO}" font-size="13" font-weight="600" fill="{theme.ink}">{_xml_text("LLM Evals & Red-Teaming")}</text>
 
-    <rect x="404" y="268" width="184" height="34" rx="9" fill="{theme.emerald_soft}" stroke="{theme.emerald_border}" stroke-width="1"/>
-    <circle cx="420" cy="285" r="3" fill="{theme.emerald}"/>
-    <text x="431" y="289" font-family="{FONT_MONO}" font-size="11" font-weight="700" fill="{theme.emerald}">Open to AI / ML Roles</text>
+    <rect x="428" y="278" width="198" height="38" rx="10" fill="{theme.emerald_soft}" stroke="{theme.emerald_border}" stroke-width="1"/>
+    <circle cx="444" cy="297" r="3.2" fill="{theme.emerald}"/>
+    <text x="455" y="301.5" font-family="{FONT_MONO}" font-size="13" font-weight="700" fill="{theme.emerald}">Open to AI / ML Roles</text>
 
     <!-- Right Systems Architecture & Signal-Flow Studio Card -->
-    <rect x="664" y="26" width="508" height="288" rx="14" fill="{panel_fill}" stroke="{theme.border}" stroke-width="1.1"/>
-    <text x="684" y="51" font-family="{FONT_MONO}" font-size="10" font-weight="700" letter-spacing="0.65" fill="{theme.muted}">{_xml_text("SYSTEMS ARCHITECTURE \u00b7 FIRST-PRINCIPLES ML")}</text>
-    <rect x="1078" y="36" width="76" height="22" rx="11" fill="{theme.emerald_soft}" stroke="{theme.emerald_border}" stroke-width="1"/>
-    <text x="1116" y="50.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="9.5" font-weight="700" fill="{theme.emerald}">ACTIVE</text>
-    <line x1="680" y1="66" x2="1156" y2="66" stroke="{theme.border}" stroke-width="0.9"/>
+    <rect x="670" y="24" width="504" height="308" rx="14" fill="{panel_fill}" stroke="{theme.border}" stroke-width="1.1"/>
+    <text x="688" y="51" font-family="{FONT_MONO}" font-size="11.5" font-weight="700" letter-spacing="0.55" fill="{theme.muted}">{_xml_text("SYSTEMS ARCHITECTURE \u00b7 FIRST-PRINCIPLES ML")}</text>
+    <rect x="1074" y="34" width="84" height="25" rx="12.5" fill="{theme.emerald_soft}" stroke="{theme.emerald_border}" stroke-width="1"/>
+    <text x="1116" y="50.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="11" font-weight="700" fill="{theme.emerald}">ACTIVE</text>
+    <line x1="686" y1="68" x2="1158" y2="68" stroke="{theme.border}" stroke-width="0.9"/>
 
     <!-- Base Signal Paths (Static Guides) -->
-    <path d="M 780 120 C 804 120, 804 102, 830 102" fill="none" stroke="{theme.border}" stroke-width="1.4"/>
-    <path d="M 780 120 C 806 120, 806 150, 830 150" fill="none" stroke="{theme.border}" stroke-width="1.4"/>
-    <path d="M 780 184 C 806 184, 806 150, 830 150" fill="none" stroke="{theme.border}" stroke-width="1.4"/>
-    <path d="M 780 184 C 804 184, 804 198, 830 198" fill="none" stroke="{theme.border}" stroke-width="1.4"/>
+    <path d="M 800 122 C 818 122, 818 103, 836 103" fill="none" stroke="{theme.border}" stroke-width="1.4"/>
+    <path d="M 800 122 C 818 122, 818 155, 836 155" fill="none" stroke="{theme.border}" stroke-width="1.4"/>
+    <path d="M 800 188 C 818 188, 818 155, 836 155" fill="none" stroke="{theme.border}" stroke-width="1.4"/>
+    <path d="M 800 188 C 818 188, 818 207, 836 207" fill="none" stroke="{theme.border}" stroke-width="1.4"/>
 
-    <path d="M 998 102 C 1024 102, 1024 134, 1048 134" fill="none" stroke="{theme.border}" stroke-width="1.4"/>
-    <path d="M 998 150 L 1048 150" fill="none" stroke="{theme.border}" stroke-width="1.4"/>
-    <path d="M 998 198 C 1024 198, 1024 166, 1048 166" fill="none" stroke="{theme.border}" stroke-width="1.4"/>
+    <path d="M 1012 103 C 1030 103, 1030 138, 1048 138" fill="none" stroke="{theme.border}" stroke-width="1.4"/>
+    <path d="M 1012 155 L 1048 155" fill="none" stroke="{theme.border}" stroke-width="1.4"/>
+    <path d="M 1012 207 C 1030 207, 1030 172, 1048 172" fill="none" stroke="{theme.border}" stroke-width="1.4"/>
 
     <!-- Animated Signal Pulses -->
-    <path d="M 780 120 C 804 120, 804 102, 830 102" fill="none" stroke="url(#signalGrad)" stroke-width="1.8" stroke-linecap="round" class="signal-fast"/>
-    <path d="M 780 120 C 806 120, 806 150, 830 150" fill="none" stroke="url(#signalGrad)" stroke-width="1.6" stroke-linecap="round" class="signal-mid"/>
-    <path d="M 780 184 C 806 184, 806 150, 830 150" fill="none" stroke="url(#signalGrad)" stroke-width="1.6" stroke-linecap="round" class="signal-slow"/>
-    <path d="M 780 184 C 804 184, 804 198, 830 198" fill="none" stroke="url(#signalGradViolet)" stroke-width="1.8" stroke-linecap="round" class="signal-mid"/>
+    <path d="M 800 122 C 818 122, 818 103, 836 103" fill="none" stroke="url(#signalGrad)" stroke-width="1.8" stroke-linecap="round" class="signal-fast"/>
+    <path d="M 800 122 C 818 122, 818 155, 836 155" fill="none" stroke="url(#signalGrad)" stroke-width="1.6" stroke-linecap="round" class="signal-mid"/>
+    <path d="M 800 188 C 818 188, 818 155, 836 155" fill="none" stroke="url(#signalGrad)" stroke-width="1.6" stroke-linecap="round" class="signal-slow"/>
+    <path d="M 800 188 C 818 188, 818 207, 836 207" fill="none" stroke="url(#signalGradViolet)" stroke-width="1.8" stroke-linecap="round" class="signal-mid"/>
 
-    <path d="M 998 102 C 1024 102, 1024 134, 1048 134" fill="none" stroke="url(#signalGrad)" stroke-width="1.9" stroke-linecap="round" class="signal-fast"/>
-    <path d="M 998 150 L 1048 150" fill="none" stroke="url(#signalGrad)" stroke-width="1.9" stroke-linecap="round" class="signal-mid"/>
-    <path d="M 998 198 C 1024 198, 1024 166, 1048 166" fill="none" stroke="url(#signalGradViolet)" stroke-width="1.9" stroke-linecap="round" class="signal-slow"/>
+    <path d="M 1012 103 C 1030 103, 1030 138, 1048 138" fill="none" stroke="url(#signalGrad)" stroke-width="1.9" stroke-linecap="round" class="signal-fast"/>
+    <path d="M 1012 155 L 1048 155" fill="none" stroke="url(#signalGrad)" stroke-width="1.9" stroke-linecap="round" class="signal-mid"/>
+    <path d="M 1012 207 C 1030 207, 1030 172, 1048 172" fill="none" stroke="url(#signalGradViolet)" stroke-width="1.9" stroke-linecap="round" class="signal-slow"/>
 
     <!-- Stage 1: Input / Noise Nodes -->
-    <rect x="684" y="98" width="96" height="44" rx="9" fill="{node_fill}" stroke="{theme.border}" stroke-width="1"/>
-    <circle cx="698" cy="113" r="3" fill="{theme.blue}"/>
-    <text x="708" y="117" font-family="{FONT_SANS}" font-size="11.5" font-weight="700" fill="{theme.ink}">Prompts</text>
-    <text x="696" y="133" font-family="{FONT_MONO}" font-size="9" fill="{theme.muted}">tokens / ctx</text>
+    <rect x="688" y="98" width="112" height="48" rx="9" fill="{node_fill}" stroke="{theme.border}" stroke-width="1"/>
+    <circle cx="702" cy="115" r="3.2" fill="{theme.blue}"/>
+    <text x="712" y="119.5" font-family="{FONT_SANS}" font-size="13" font-weight="700" fill="{theme.ink}">Prompts</text>
+    <text x="700" y="137" font-family="{FONT_MONO}" font-size="10.5" fill="{theme.muted}">tokens / ctx</text>
 
-    <rect x="684" y="162" width="96" height="44" rx="9" fill="{node_fill}" stroke="{theme.border}" stroke-width="1"/>
-    <circle cx="698" cy="177" r="3" fill="{theme.cyan}"/>
-    <text x="708" y="181" font-family="{FONT_SANS}" font-size="11.5" font-weight="700" fill="{theme.ink}">Noise x0</text>
-    <text x="696" y="197" font-family="{FONT_MONO}" font-size="9" fill="{theme.muted}">N(0, I) grid</text>
+    <rect x="688" y="164" width="112" height="48" rx="9" fill="{node_fill}" stroke="{theme.border}" stroke-width="1"/>
+    <circle cx="702" cy="181" r="3.2" fill="{theme.cyan}"/>
+    <text x="712" y="185.5" font-family="{FONT_SANS}" font-size="13" font-weight="700" fill="{theme.ink}">Noise x0</text>
+    <text x="700" y="203" font-family="{FONT_MONO}" font-size="10.5" fill="{theme.muted}">N(0, I) grid</text>
 
     <!-- Stage 2: Core Systems Modules -->
-    <rect x="830" y="84" width="168" height="36" rx="8" fill="{node_fill}" stroke="{theme.emerald_border}" stroke-width="1.1"/>
-    <rect x="840" y="93" width="3.5" height="18" rx="1.75" fill="{theme.emerald}"/>
-    <text x="852" y="100" font-family="{FONT_SANS}" font-size="11.5" font-weight="700" fill="{theme.ink}">Tiled Kernels</text>
-    <text x="852" y="113" font-family="{FONT_MONO}" font-size="8.8" fill="{theme.secondary}">{_xml_text("Triton \u00b7 FlashAttn")}</text>
-    <circle cx="984" cy="102" r="3" fill="{theme.emerald}" class="node-pulse"/>
+    <rect x="836" y="82" width="176" height="42" rx="8" fill="{node_fill}" stroke="{theme.emerald_border}" stroke-width="1.1"/>
+    <rect x="846" y="92" width="3.5" height="22" rx="1.75" fill="{theme.emerald}"/>
+    <text x="858" y="100" font-family="{FONT_SANS}" font-size="13" font-weight="700" fill="{theme.ink}">Tiled Kernels</text>
+    <text x="858" y="116" font-family="{FONT_MONO}" font-size="10.5" fill="{theme.secondary}">{_xml_text("Triton \u00b7 FlashAttn")}</text>
+    <circle cx="998" cy="103" r="3.2" fill="{theme.emerald}" class="node-pulse"/>
 
-    <rect x="830" y="132" width="168" height="36" rx="8" fill="{node_fill}" stroke="{theme.border}" stroke-width="1"/>
-    <rect x="840" y="141" width="3.5" height="18" rx="1.75" fill="{theme.cyan}"/>
-    <text x="852" y="148" font-family="{FONT_SANS}" font-size="11.5" font-weight="700" fill="{theme.ink}">Flow ODEs</text>
-    <text x="852" y="161" font-family="{FONT_MONO}" font-size="8.8" fill="{theme.secondary}">{_xml_text("DDPM \u00b7 2-RF Reflow")}</text>
-    <circle cx="984" cy="150" r="3" fill="{theme.cyan}" class="node-pulse"/>
+    <rect x="836" y="134" width="176" height="42" rx="8" fill="{node_fill}" stroke="{theme.border}" stroke-width="1"/>
+    <rect x="846" y="144" width="3.5" height="22" rx="1.75" fill="{theme.cyan}"/>
+    <text x="858" y="152" font-family="{FONT_SANS}" font-size="13" font-weight="700" fill="{theme.ink}">Flow ODEs</text>
+    <text x="858" y="168" font-family="{FONT_MONO}" font-size="10.5" fill="{theme.secondary}">{_xml_text("DDPM \u00b7 2-RF Reflow")}</text>
+    <circle cx="998" cy="155" r="3.2" fill="{theme.cyan}" class="node-pulse"/>
 
-    <rect x="830" y="180" width="168" height="36" rx="8" fill="{node_fill}" stroke="{theme.border}" stroke-width="1"/>
-    <rect x="840" y="189" width="3.5" height="18" rx="1.75" fill="{theme.violet}"/>
-    <text x="852" y="196" font-family="{FONT_SANS}" font-size="11.5" font-weight="700" fill="{theme.ink}">LLM Evals</text>
-    <text x="852" y="209" font-family="{FONT_MONO}" font-size="8.8" fill="{theme.secondary}">{_xml_text("AFIM \u00b7 Cited RAG")}</text>
-    <circle cx="984" cy="198" r="3" fill="{theme.violet}" class="node-pulse"/>
+    <rect x="836" y="186" width="176" height="42" rx="8" fill="{node_fill}" stroke="{theme.border}" stroke-width="1"/>
+    <rect x="846" y="196" width="3.5" height="22" rx="1.75" fill="{theme.violet}"/>
+    <text x="858" y="204" font-family="{FONT_SANS}" font-size="13" font-weight="700" fill="{theme.ink}">LLM Evals</text>
+    <text x="858" y="220" font-family="{FONT_MONO}" font-size="10.5" fill="{theme.secondary}">{_xml_text("AFIM \u00b7 Cited RAG")}</text>
+    <circle cx="998" cy="207" r="3.2" fill="{theme.violet}" class="node-pulse"/>
 
     <!-- Stage 3: Verified Systems Output Node -->
-    <rect x="1048" y="108" width="106" height="84" rx="12" fill="{featured_card_bg}" stroke="{theme.emerald_border}" stroke-width="1.2"/>
-    <circle cx="1101" cy="133" r="11" fill="{theme.emerald}" opacity="0.16"/>
-    <path d="M 1095.5 133 L 1099.5 137 L 1107 129" fill="none" stroke="{theme.emerald}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="1101" y="162" text-anchor="middle" font-family="{FONT_SANS}" font-size="12" font-weight="800" fill="{theme.emerald}">Verified</text>
-    <text x="1101" y="178" text-anchor="middle" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" fill="{theme.ink}">Systems</text>
+    <rect x="1048" y="110" width="110" height="90" rx="12" fill="{featured_card_bg}" stroke="{theme.emerald_border}" stroke-width="1.2"/>
+    <circle cx="1103" cy="136" r="12" fill="{theme.emerald}" opacity="0.16"/>
+    <path d="M 1097 136 L 1101.2 140.2 L 1109.5 131.5" fill="none" stroke="{theme.emerald}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1103" y="168" text-anchor="middle" font-family="{FONT_SANS}" font-size="13.5" font-weight="800" fill="{theme.emerald}">Verified</text>
+    <text x="1103" y="186" text-anchor="middle" font-family="{FONT_MONO}" font-size="11.2" font-weight="600" fill="{theme.ink}">Systems</text>
 
     <!-- Stage Labels -->
-    <text x="732" y="232" text-anchor="middle" font-family="{FONT_MONO}" font-size="9" fill="{theme.muted}">Input / Noise</text>
-    <text x="914" y="232" text-anchor="middle" font-family="{FONT_MONO}" font-size="9" fill="{theme.muted}">{_xml_text("Kernels \u00b7 ODEs \u00b7 Evals")}</text>
-    <text x="1101" y="232" text-anchor="middle" font-family="{FONT_MONO}" font-size="9" font-weight="700" fill="{theme.emerald}">Verified Systems</text>
+    <text x="744" y="248" text-anchor="middle" font-family="{FONT_MONO}" font-size="10.5" fill="{theme.muted}">Input / Noise</text>
+    <text x="924" y="248" text-anchor="middle" font-family="{FONT_MONO}" font-size="10.5" fill="{theme.muted}">{_xml_text("Kernels \u00b7 ODEs \u00b7 Evals")}</text>
+    <text x="1103" y="248" text-anchor="middle" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="{theme.emerald}">Verified Systems</text>
 
     <!-- Bottom Telemetry Micro-Bars -->
-    <line x1="680" y1="248" x2="1156" y2="248" stroke="{theme.border}" stroke-width="0.9"/>
+    <line x1="686" y1="264" x2="1158" y2="264" stroke="{theme.border}" stroke-width="0.9"/>
 
-    <text x="684" y="269" font-family="{FONT_MONO}" font-size="9" font-weight="700" letter-spacing="0.5" fill="{theme.muted}">SRAM TILING</text>
-    <text x="822" y="269" text-anchor="end" font-family="{FONT_MONO}" font-size="9" font-weight="700" fill="{theme.emerald}">O(N)</text>
-    <rect x="684" y="278" width="138" height="5.5" rx="2.75" fill="{track_fill}"/>
-    <rect x="684" y="278" width="122" height="5.5" rx="2.75" fill="{theme.emerald}"/>
+    <text x="688" y="287" font-family="{FONT_MONO}" font-size="10.8" font-weight="700" letter-spacing="0.4" fill="{theme.muted}">SRAM TILING</text>
+    <text x="832" y="287" text-anchor="end" font-family="{FONT_MONO}" font-size="10.8" font-weight="700" fill="{theme.emerald}">O(N)</text>
+    <rect x="688" y="297" width="144" height="6" rx="3" fill="{track_fill}"/>
+    <rect x="688" y="297" width="128" height="6" rx="3" fill="{theme.emerald}"/>
 
-    <text x="848" y="269" font-family="{FONT_MONO}" font-size="9" font-weight="700" letter-spacing="0.5" fill="{theme.muted}">GROUNDING</text>
-    <text x="986" y="269" text-anchor="end" font-family="{FONT_MONO}" font-size="9" font-weight="700" fill="{theme.cyan}">CITED</text>
-    <rect x="848" y="278" width="138" height="5.5" rx="2.75" fill="{track_fill}"/>
-    <rect x="848" y="278" width="128" height="5.5" rx="2.75" fill="{theme.cyan}"/>
+    <text x="851" y="287" font-family="{FONT_MONO}" font-size="10.8" font-weight="700" letter-spacing="0.4" fill="{theme.muted}">GROUNDING</text>
+    <text x="995" y="287" text-anchor="end" font-family="{FONT_MONO}" font-size="10.8" font-weight="700" fill="{theme.cyan}">CITED</text>
+    <rect x="851" y="297" width="144" height="6" rx="3" fill="{track_fill}"/>
+    <rect x="851" y="297" width="134" height="6" rx="3" fill="{theme.cyan}"/>
 
-    <text x="1012" y="269" font-family="{FONT_MONO}" font-size="9" font-weight="700" letter-spacing="0.5" fill="{theme.muted}">DETERMINISM</text>
-    <text x="1154" y="269" text-anchor="end" font-family="{FONT_MONO}" font-size="9" font-weight="700" fill="{theme.violet}">CI</text>
-    <rect x="1012" y="278" width="142" height="5.5" rx="2.75" fill="{track_fill}"/>
-    <rect x="1012" y="278" width="136" height="5.5" rx="2.75" fill="{theme.violet}"/>
+    <text x="1014" y="287" font-family="{FONT_MONO}" font-size="10.8" font-weight="700" letter-spacing="0.4" fill="{theme.muted}">DETERMINISM</text>
+    <text x="1158" y="287" text-anchor="end" font-family="{FONT_MONO}" font-size="10.8" font-weight="700" fill="{theme.violet}">CI</text>
+    <rect x="1014" y="297" width="144" height="6" rx="3" fill="{track_fill}"/>
+    <rect x="1014" y="297" width="138" height="6" rx="3" fill="{theme.violet}"/>
   </g>
 
-  <rect x="1" y="1" width="1198" height="338" rx="18" fill="none" stroke="{theme.border}" stroke-width="1.2"/>
+  <rect x="1" y="1" width="1198" height="354" rx="18" fill="none" stroke="{theme.border}" stroke-width="1.2"/>
 </svg>
 '''
     return _ensure_pure_ascii_svg(svg, f"hero-{theme.name}")
 
 
 def render_focus_bento_svg(theme: ThemeTokens) -> str:
-    """Render the 1200x160 four-card focus areas bento strip."""
+    """Render the 1200x186 four-card focus areas bento strip."""
     cards = [
         (
             "01",
@@ -387,7 +387,7 @@ def render_focus_bento_svg(theme: ThemeTokens) -> str:
     ]
 
     card_w = 285
-    card_h = 144
+    card_h = 170
     gap = 20
     parts: list[str] = []
     for idx, (num, eyebrow, title, sub1, sub2, accent, featured) in enumerate(cards):
@@ -408,24 +408,24 @@ def render_focus_bento_svg(theme: ThemeTokens) -> str:
         parts.append(
             f'''  <g transform="translate({cx}, 8)">
     <rect x="0.5" y="0.5" width="{card_w - 1}" height="{card_h - 1}" rx="14" fill="{bg}" stroke="{stroke}" stroke-width="1.15"/>
-{glow_rect}    <rect x="20" y="16" width="9" height="9" rx="2.5" fill="{accent}"/>
-    <text x="{card_w - 20}" y="23" text-anchor="end" font-family="{FONT_MONO}" font-size="10" font-weight="700" fill="{theme.muted}">{num}</text>
-    <text x="20" y="46" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="{theme.muted}">{_xml_text(eyebrow)}</text>
-    <text x="20" y="80" font-family="{FONT_SANS}" font-size="21.5" font-weight="800" letter-spacing="-0.45" fill="{title_colour}">{_xml_text(title)}</text>
-    <text x="20" y="107" font-family="{FONT_SANS}" font-size="12" font-weight="500" fill="{theme.secondary}">{_xml_text(sub1)}</text>
-    <text x="20" y="125" font-family="{FONT_MONO}" font-size="10.5" font-weight="500" fill="{theme.muted}">{_xml_text(sub2)}</text>
+{glow_rect}    <rect x="20" y="18" width="10" height="10" rx="3" fill="{accent}"/>
+    <text x="{card_w - 20}" y="27" text-anchor="end" font-family="{FONT_MONO}" font-size="12" font-weight="700" fill="{theme.muted}">{num}</text>
+    <text x="20" y="54" font-family="{FONT_MONO}" font-size="12" font-weight="700" letter-spacing="0.7" fill="{theme.muted}">{_xml_text(eyebrow)}</text>
+    <text x="20" y="92" font-family="{FONT_SANS}" font-size="22.5" font-weight="800" letter-spacing="-0.45" fill="{title_colour}">{_xml_text(title)}</text>
+    <text x="20" y="124" font-family="{FONT_SANS}" font-size="14.2" font-weight="500" fill="{theme.secondary}">{_xml_text(sub1)}</text>
+    <text x="20" y="148" font-family="{FONT_MONO}" font-size="12.5" font-weight="500" fill="{theme.muted}">{_xml_text(sub2)}</text>
   </g>'''
         )
 
     svg = f'''<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" width="1200" height="160" role="img" aria-label="Core Focus Areas Bento Strip">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 186" width="1200" height="186" role="img" aria-label="Core Focus Areas Bento Strip">
   <defs>
     <radialGradient id="focusFeaturedGlow" cx="92%" cy="12%" r="72%">
       <stop offset="0%" stop-color="{theme.emerald}" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="{theme.emerald}" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect x="0" y="0" width="1200" height="160" fill="none"/>
+  <rect x="0" y="0" width="1200" height="186" fill="none"/>
 {chr(10).join(parts)}
 </svg>
 '''
@@ -446,7 +446,7 @@ def _render_pill_row(
     parts: list[str] = []
     cur_x = start_x
     for idx, tag in enumerate(tags):
-        width = max(56, int(len(tag) * 6.5 + 22))
+        width = max(58, int(len(tag) * 7.5 + 20))
         if accent_first and idx == 0:
             bg = theme.emerald_soft
             stroke = theme.emerald_border
@@ -456,10 +456,10 @@ def _render_pill_row(
             stroke = theme.border
             text_fill = theme.secondary
         parts.append(
-            f'  <rect x="{cur_x}" y="{y}" width="{width}" height="24" rx="6" '
+            f'  <rect x="{cur_x}" y="{y}" width="{width}" height="28" rx="7" '
             f'fill="{bg}" stroke="{stroke}" stroke-width="0.95"/>\n'
-            f'  <text x="{cur_x + width / 2:.1f}" y="{y + 15.5:.1f}" text-anchor="middle" '
-            f'font-family="{FONT_MONO}" font-size="10" font-weight="600" '
+            f'  <text x="{cur_x + width / 2:.1f}" y="{y + 18:.1f}" text-anchor="middle" '
+            f'font-family="{FONT_MONO}" font-size="12" font-weight="600" '
             f'fill="{text_fill}">{_xml_text(tag)}</text>'
         )
         cur_x += width + 8
@@ -481,7 +481,7 @@ def _render_project_card_shell(
     visual_svg: str,
     featured: bool = False,
 ) -> str:
-    """Render a 590x235 clickable project showcase card with a bespoke right-hand visual."""
+    """Render a 590x262 clickable project showcase card with a bespoke right-hand visual."""
     is_dark = theme.name == "dark"
     card_bg = theme.inset if (featured and not is_dark) else theme.card
     card_stroke = theme.emerald_border if featured else theme.border
@@ -491,38 +491,38 @@ def _render_project_card_shell(
     inset_stroke = theme.emerald_border if featured else theme.border
 
     desc_elements: list[str] = []
-    base_y = 95 if len(desc_lines) == 3 else 100
-    line_step = 18
+    base_y = 102 if len(desc_lines) == 3 else 110
+    line_step = 21 if len(desc_lines) == 3 else 22
     for idx, line in enumerate(desc_lines):
         desc_elements.append(
             f'    <text x="24" y="{base_y + idx * line_step}" font-family="{FONT_SANS}" '
-            f'font-size="12.5" font-weight="400" fill="{theme.secondary}">{_xml_text(line)}</text>'
+            f'font-size="14.5" font-weight="400" fill="{theme.secondary}">{_xml_text(line)}</text>'
         )
 
-    pills_y = 148 if len(desc_lines) == 3 else 142
-    pills_svg = _render_pill_row(tags, 24, pills_y, theme, accent_first=featured)
+    pills_y = 170
+    pills_svg = _render_pill_row(tags, 24, pills_y, theme, accent_first=False)
 
     svg = f'''<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 235" width="590" height="235" role="img" aria-label="{_xml_text(aria_label)}">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 262" width="590" height="262" role="img" aria-label="{_xml_text(aria_label)}">
   <defs>
     <radialGradient id="{card_id}Glow" cx="92%" cy="10%" r="58%">
       <stop offset="0%" stop-color="{accent}" stop-opacity="{glow_op}"/>
       <stop offset="100%" stop-color="{accent}" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="{card_id}Clip">
-      <rect x="1" y="1" width="588" height="233" rx="16"/>
+      <rect x="1" y="1" width="588" height="260" rx="16"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#{card_id}Clip)">
-    <rect x="0" y="0" width="590" height="235" fill="{card_bg}"/>
-    <rect x="0" y="0" width="590" height="235" fill="url(#{card_id}Glow)"/>
+    <rect x="0" y="0" width="590" height="262" fill="{card_bg}"/>
+    <rect x="0" y="0" width="590" height="262" fill="url(#{card_id}Glow)"/>
 
     <!-- Left Content Column -->
-    <circle cx="28" cy="25.5" r="3.4" fill="{accent}"/>
-    <text x="40" y="29" font-family="{FONT_MONO}" font-size="9.8" font-weight="700" letter-spacing="0.75" fill="{accent}">{_xml_text(eyebrow)}</text>
+    <circle cx="28" cy="27" r="3.6" fill="{accent}"/>
+    <text x="40" y="31" font-family="{FONT_MONO}" font-size="11.5" font-weight="700" letter-spacing="0.65" fill="{accent}">{_xml_text(eyebrow)}</text>
 
-    <text x="24" y="68" font-family="{FONT_SANS}" font-size="22" font-weight="800" letter-spacing="-0.45" fill="{theme.ink}">{_xml_text(title)}</text>
+    <text x="24" y="72" font-family="{FONT_SANS}" font-size="23" font-weight="800" letter-spacing="-0.45" fill="{theme.ink}">{_xml_text(title)}</text>
 
 {chr(10).join(desc_elements)}
 
@@ -530,16 +530,16 @@ def _render_project_card_shell(
 {pills_svg}
 
     <!-- Right Bespoke Mini-Visual Inset -->
-    <rect x="404" y="20" width="164" height="152" rx="12" fill="{inset_bg}" stroke="{inset_stroke}" stroke-width="1"/>
+    <rect x="404" y="20" width="166" height="178" rx="12" fill="{inset_bg}" stroke="{inset_stroke}" stroke-width="1"/>
 {visual_svg}
 
     <!-- Bottom Footer Bar -->
-    <line x1="24" y1="188" x2="566" y2="188" stroke="{theme.border}" stroke-width="0.9"/>
-    <text x="24" y="213" font-family="{FONT_MONO}" font-size="10.2" font-weight="500" fill="{theme.muted}">{_xml_text(footer_left)}</text>
-    <text x="566" y="213" text-anchor="end" font-family="{FONT_MONO}" font-size="11" font-weight="700" fill="{accent}">{_xml_text(footer_right)}</text>
+    <line x1="24" y1="214" x2="566" y2="214" stroke="{theme.border}" stroke-width="0.9"/>
+    <text x="24" y="242" font-family="{FONT_MONO}" font-size="12.5" font-weight="500" fill="{theme.muted}">{_xml_text(footer_left)}</text>
+    <text x="566" y="242" text-anchor="end" font-family="{FONT_MONO}" font-size="12.5" font-weight="700" fill="{accent}">{_xml_text(footer_right)}</text>
   </g>
 
-  <rect x="1" y="1" width="588" height="233" rx="16" fill="none" stroke="{card_stroke}" stroke-width="{stroke_w}"/>
+  <rect x="1" y="1" width="588" height="260" rx="16" fill="none" stroke="{card_stroke}" stroke-width="{stroke_w}"/>
 </svg>
 '''
     return _ensure_pure_ascii_svg(svg, f"{card_id}-{theme.name}")
@@ -548,9 +548,9 @@ def _render_project_card_shell(
 def render_card_afim_svg(theme: ThemeTokens) -> str:
     """Render Card 1: AFIM Benchmark Replication (LLM Safety Audit)."""
     track_fill = "#262626" if theme.name == "dark" else "#e5e7eb"
-    # Radar centre inside right inset (x=404..568, y=20..172)
-    cx, cy = 486.0, 74.0
-    r_outer = 28.0
+    # Radar centre inside right inset (x=404..570, y=20..198)
+    cx, cy = 487.0, 83.0
+    r_outer = 31.0
     axes = 5
     outer_pts: list[str] = []
     mid_pts: list[str] = []
@@ -570,25 +570,25 @@ def render_card_afim_svg(theme: ThemeTokens) -> str:
             f'stroke="{theme.border}" stroke-width="0.8"/>'
         )
 
-    visual = f'''    <text x="418" y="38" font-family="{FONT_MONO}" font-size="8.5" font-weight="700" letter-spacing="0.6" fill="{theme.muted}">AFIM SAFETY RADAR</text>
+    visual = f'''    <text x="418" y="40" font-family="{FONT_MONO}" font-size="10.2" font-weight="700" letter-spacing="0.5" fill="{theme.muted}">AFIM SAFETY RADAR</text>
     <polygon points="{" ".join(outer_pts)}" fill="none" stroke="{theme.border}" stroke-width="0.9"/>
     <polygon points="{" ".join(mid_pts)}" fill="none" stroke="{theme.border}" stroke-width="0.8" stroke-dasharray="2 2"/>
 {chr(10).join(spokes)}
     <polygon points="{" ".join(poly_pts)}" fill="{theme.cyan}" fill-opacity="0.22" stroke="{theme.cyan}" stroke-width="1.6"/>
-    <circle cx="{cx:.1f}" cy="{cy:.1f}" r="2.2" fill="{theme.emerald}"/>
+    <circle cx="{cx:.1f}" cy="{cy:.1f}" r="2.3" fill="{theme.emerald}"/>
 
     <!-- Mini Audit Bar Comparison -->
-    <text x="418" y="122" font-family="{FONT_MONO}" font-size="8.2" fill="{theme.secondary}">PRISM</text>
-    <rect x="456" y="116" width="96" height="5.5" rx="2.75" fill="{track_fill}"/>
-    <rect x="456" y="116" width="84" height="5.5" rx="2.75" fill="{theme.emerald}"/>
+    <text x="418" y="138" font-family="{FONT_MONO}" font-size="10" fill="{theme.secondary}">PRISM</text>
+    <rect x="462" y="131.5" width="94" height="6.5" rx="3.25" fill="{track_fill}"/>
+    <rect x="462" y="131.5" width="82" height="6.5" rx="3.25" fill="{theme.emerald}"/>
 
-    <text x="418" y="138" font-family="{FONT_MONO}" font-size="8.2" fill="{theme.secondary}">FRONT</text>
-    <rect x="456" y="132" width="96" height="5.5" rx="2.75" fill="{track_fill}"/>
-    <rect x="456" y="132" width="70" height="5.5" rx="2.75" fill="{theme.cyan}"/>
+    <text x="418" y="158" font-family="{FONT_MONO}" font-size="10" fill="{theme.secondary}">FRONT</text>
+    <rect x="462" y="151.5" width="94" height="6.5" rx="3.25" fill="{track_fill}"/>
+    <rect x="462" y="151.5" width="68" height="6.5" rx="3.25" fill="{theme.cyan}"/>
 
-    <text x="418" y="154" font-family="{FONT_MONO}" font-size="8.2" fill="{theme.secondary}">BASE</text>
-    <rect x="456" y="148" width="96" height="5.5" rx="2.75" fill="{track_fill}"/>
-    <rect x="456" y="148" width="46" height="5.5" rx="2.75" fill="{theme.amber}"/>'''
+    <text x="418" y="178" font-family="{FONT_MONO}" font-size="10" fill="{theme.secondary}">BASE</text>
+    <rect x="462" y="171.5" width="94" height="6.5" rx="3.25" fill="{track_fill}"/>
+    <rect x="462" y="171.5" width="45" height="6.5" rx="3.25" fill="{theme.amber}"/>'''
 
     return _render_project_card_shell(
         theme,
@@ -613,31 +613,31 @@ def render_card_afim_svg(theme: ThemeTokens) -> str:
 def render_card_rag_svg(theme: ThemeTokens) -> str:
     """Render Card 2: RAG From Scratch (ChromaDB -> MiniLM-SQuAD2 -> Cited)."""
     box_fill = theme.card if theme.name == "dark" else "#f8faf9"
-    visual = f'''    <text x="418" y="38" font-family="{FONT_MONO}" font-size="8.5" font-weight="700" letter-spacing="0.6" fill="{theme.muted}">GROUNDED PIPELINE</text>
+    visual = f'''    <text x="418" y="40" font-family="{FONT_MONO}" font-size="10.2" font-weight="700" letter-spacing="0.5" fill="{theme.muted}">GROUNDED PIPELINE</text>
 
     <!-- Step 1: Retrieve -->
-    <rect x="418" y="48" width="136" height="28" rx="6" fill="{box_fill}" stroke="{theme.border}" stroke-width="0.9"/>
-    <circle cx="430" cy="62" r="3" fill="{theme.blue}"/>
-    <text x="439" y="65.5" font-family="{FONT_SANS}" font-size="10.2" font-weight="700" fill="{theme.ink}">1. Retrieve</text>
-    <text x="546" y="65" text-anchor="end" font-family="{FONT_MONO}" font-size="8.2" fill="{theme.blue}">chroma</text>
+    <rect x="418" y="52" width="138" height="34" rx="7" fill="{box_fill}" stroke="{theme.border}" stroke-width="0.9"/>
+    <circle cx="429" cy="69" r="3.2" fill="{theme.blue}"/>
+    <text x="438" y="73" font-family="{FONT_SANS}" font-size="11.8" font-weight="700" fill="{theme.ink}">1. Retrieve</text>
+    <text x="548" y="72.5" text-anchor="end" font-family="{FONT_MONO}" font-size="9.8" fill="{theme.blue}">chroma</text>
 
-    <line x1="486" y1="76" x2="486" y2="88" stroke="{theme.blue}" stroke-width="1.3"/>
-    <polygon points="483,86 489,86 486,90" fill="{theme.blue}"/>
+    <line x1="487" y1="86" x2="487" y2="99" stroke="{theme.blue}" stroke-width="1.4"/>
+    <polygon points="483.5,96.5 490.5,96.5 487,101" fill="{theme.blue}"/>
 
     <!-- Step 2: Verify -->
-    <rect x="418" y="91" width="136" height="28" rx="6" fill="{box_fill}" stroke="{theme.border}" stroke-width="0.9"/>
-    <circle cx="430" cy="105" r="3" fill="{theme.cyan}"/>
-    <text x="439" y="108.5" font-family="{FONT_SANS}" font-size="10.2" font-weight="700" fill="{theme.ink}">2. Verify</text>
-    <text x="546" y="108" text-anchor="end" font-family="{FONT_MONO}" font-size="8.2" fill="{theme.cyan}">minilm</text>
+    <rect x="418" y="102" width="138" height="34" rx="7" fill="{box_fill}" stroke="{theme.border}" stroke-width="0.9"/>
+    <circle cx="429" cy="119" r="3.2" fill="{theme.cyan}"/>
+    <text x="438" y="123" font-family="{FONT_SANS}" font-size="11.8" font-weight="700" fill="{theme.ink}">2. Verify</text>
+    <text x="548" y="122.5" text-anchor="end" font-family="{FONT_MONO}" font-size="9.8" fill="{theme.cyan}">minilm</text>
 
-    <line x1="486" y1="119" x2="486" y2="131" stroke="{theme.emerald}" stroke-width="1.3"/>
-    <polygon points="483,129 489,129 486,133" fill="{theme.emerald}"/>
+    <line x1="487" y1="136" x2="487" y2="149" stroke="{theme.emerald}" stroke-width="1.4"/>
+    <polygon points="483.5,146.5 490.5,146.5 487,151" fill="{theme.emerald}"/>
 
     <!-- Step 3: Cite & Abstain -->
-    <rect x="418" y="134" width="136" height="28" rx="6" fill="{theme.emerald_soft}" stroke="{theme.emerald_border}" stroke-width="0.95"/>
-    <circle cx="430" cy="148" r="3" fill="{theme.emerald}"/>
-    <text x="439" y="151.5" font-family="{FONT_SANS}" font-size="10.2" font-weight="700" fill="{theme.emerald}">3. Cite 6/6</text>
-    <path d="M 536 148 L 539 151 L 545 144.5" fill="none" stroke="{theme.emerald}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>'''
+    <rect x="418" y="152" width="138" height="34" rx="7" fill="{theme.emerald_soft}" stroke="{theme.emerald_border}" stroke-width="0.95"/>
+    <circle cx="429" cy="169" r="3.2" fill="{theme.emerald}"/>
+    <text x="438" y="173" font-family="{FONT_SANS}" font-size="11.8" font-weight="700" fill="{theme.emerald}">3. Cite 6/6</text>
+    <path d="M 538 169 L 541.5 172.5 L 548 165" fill="none" stroke="{theme.emerald}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>'''
 
     return _render_project_card_shell(
         theme,
@@ -669,40 +669,40 @@ def render_card_facegen_svg(theme: ThemeTokens) -> str:
     for row in range(3):
         for col in range(3):
             idx = row * 3 + col
-            nx = 420 + col * 13
-            ny = 56 + row * 13
-            cx = 514 + col * 13
-            cy = 56 + row * 13
+            nx = 420 + col * 14
+            ny = 58 + row * 14
+            cx = 514 + col * 14
+            cy = 58 + row * 14
             grid_cells.append(
-                f'    <rect x="{nx}" y="{ny}" width="10.5" height="10.5" rx="2" '
+                f'    <rect x="{nx}" y="{ny}" width="11.5" height="11.5" rx="2.2" '
                 f'fill="{theme.slate}" opacity="{noise_opacities[idx]:.2f}"/>'
             )
             grid_cells.append(
-                f'    <rect x="{cx}" y="{cy}" width="10.5" height="10.5" rx="2" '
+                f'    <rect x="{cx}" y="{cy}" width="11.5" height="11.5" rx="2.2" '
                 f'fill="{theme.violet}" opacity="{clean_opacities[idx]:.2f}"/>'
             )
 
-    visual = f'''    <text x="418" y="38" font-family="{FONT_MONO}" font-size="8.5" font-weight="700" letter-spacing="0.6" fill="{theme.muted}">LATENT DENOISE + LORA</text>
+    visual = f'''    <text x="418" y="40" font-family="{FONT_MONO}" font-size="10.2" font-weight="700" letter-spacing="0.4" fill="{theme.muted}">LATENT DENOISE + LORA</text>
 
     <!-- Noise Latent z_T to Identity Latent z_0 -->
 {chr(10).join(grid_cells)}
-    <path d="M 462 74 Q 486 58 509 74" fill="none" stroke="{theme.violet}" stroke-width="1.6" stroke-dasharray="3 2.5"/>
-    <polygon points="507,70.5 513,74 507,77.5" fill="{theme.violet}"/>
+    <path d="M 464 78 Q 487 60 509 78" fill="none" stroke="{theme.violet}" stroke-width="1.7" stroke-dasharray="3 2.5"/>
+    <polygon points="507,74.5 513,78 507,81.5" fill="{theme.violet}"/>
 
-    <text x="438" y="107" text-anchor="middle" font-family="{FONT_MONO}" font-size="8.2" fill="{theme.muted}">z_T</text>
-    <text x="486" y="107" text-anchor="middle" font-family="{FONT_MONO}" font-size="8.2" fill="{theme.violet}">U-Net</text>
-    <text x="532" y="107" text-anchor="middle" font-family="{FONT_MONO}" font-size="8.2" fill="{theme.ink}">z_0</text>
+    <text x="440" y="118" text-anchor="middle" font-family="{FONT_MONO}" font-size="10" fill="{theme.muted}">z_T</text>
+    <text x="487" y="118" text-anchor="middle" font-family="{FONT_MONO}" font-size="10" fill="{theme.violet}">U-Net</text>
+    <text x="534" y="118" text-anchor="middle" font-family="{FONT_MONO}" font-size="10" fill="{theme.ink}">z_0</text>
 
     <!-- Low-Rank LoRA Adapter Strip -->
-    <rect x="418" y="120" width="136" height="40" rx="8" fill="{box_fill}" stroke="{theme.border}" stroke-width="0.95"/>
-    <rect x="427" y="130" width="26" height="20" rx="4" fill="{theme.violet_soft}" stroke="{theme.violet}" stroke-width="0.9"/>
-    <text x="440" y="143" text-anchor="middle" font-family="{FONT_MONO}" font-size="8.5" font-weight="700" fill="{theme.violet}">A</text>
-    <line x1="455" y1="140" x2="468" y2="140" stroke="{theme.violet}" stroke-width="1.2"/>
-    <rect x="470" y="133" width="32" height="14" rx="4" fill="{theme.violet}" opacity="0.22"/>
-    <text x="486" y="143" text-anchor="middle" font-family="{FONT_MONO}" font-size="8" font-weight="700" fill="{theme.violet}">r=8</text>
-    <line x1="504" y1="140" x2="517" y2="140" stroke="{theme.rose}" stroke-width="1.2"/>
-    <rect x="519" y="130" width="26" height="20" rx="4" fill="{theme.violet_soft}" stroke="{theme.rose}" stroke-width="0.9"/>
-    <text x="532" y="143" text-anchor="middle" font-family="{FONT_MONO}" font-size="8.5" font-weight="700" fill="{theme.rose}">B</text>'''
+    <rect x="418" y="134" width="138" height="48" rx="8" fill="{box_fill}" stroke="{theme.border}" stroke-width="0.95"/>
+    <rect x="426" y="146" width="28" height="24" rx="5" fill="{theme.violet_soft}" stroke="{theme.violet}" stroke-width="0.95"/>
+    <text x="440" y="162" text-anchor="middle" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="{theme.violet}">A</text>
+    <line x1="456" y1="158" x2="467" y2="158" stroke="{theme.violet}" stroke-width="1.3"/>
+    <rect x="469" y="148" width="36" height="20" rx="5" fill="{theme.violet}" opacity="0.22"/>
+    <text x="487" y="161.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="10" font-weight="700" fill="{theme.violet}">r=8</text>
+    <line x1="507" y1="158" x2="518" y2="158" stroke="{theme.rose}" stroke-width="1.3"/>
+    <rect x="520" y="146" width="28" height="24" rx="5" fill="{theme.violet_soft}" stroke="{theme.rose}" stroke-width="0.95"/>
+    <text x="534" y="162" text-anchor="middle" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="{theme.rose}">B</text>'''
 
     return _render_project_card_shell(
         theme,
@@ -730,39 +730,39 @@ def render_card_flash_attention_svg(theme: ThemeTokens) -> str:
     stat_bg = theme.card if is_dark else "#f8faf9"
     skip_fill = "#1f1f1f" if is_dark else "#f1f5f3"
 
-    # 4x4 causal block-skip tile grid centered inside right inset (x=404..568, y=20..172)
+    # 4x4 causal block-skip tile grid centered inside right inset (x=404..570, y=20..198)
     tile_elems: list[str] = []
     for row in range(4):
         for col in range(4):
-            tx = 425 + col * 32
-            ty = 48 + row * 18
+            tx = 424 + col * 33
+            ty = 54 + row * 20
             if row > col:
                 # Full active lower-triangle causal tile
                 tile_elems.append(
-                    f'    <rect x="{tx}" y="{ty}" width="26" height="14" rx="3" '
+                    f'    <rect x="{tx}" y="{ty}" width="27" height="15" rx="3.2" '
                     f'fill="{theme.emerald}" opacity="0.88"/>'
                 )
             elif row == col:
                 # Diagonal partial causal masked tile
                 tile_elems.append(
-                    f'    <rect x="{tx}" y="{ty}" width="26" height="14" rx="3" '
+                    f'    <rect x="{tx}" y="{ty}" width="27" height="15" rx="3.2" '
                     f'fill="{theme.amber}" opacity="0.88"/>'
                 )
             else:
                 # Skipped upper-triangle block
                 tile_elems.append(
-                    f'    <rect x="{tx}" y="{ty}" width="26" height="14" rx="3" '
+                    f'    <rect x="{tx}" y="{ty}" width="27" height="15" rx="3.2" '
                     f'fill="{skip_fill}" stroke="{theme.border}" stroke-width="0.9" '
                     f'stroke-dasharray="2.5 2"/>'
                 )
 
-    visual = f'''    <text x="418" y="38" font-family="{FONT_MONO}" font-size="8.5" font-weight="700" letter-spacing="0.6" fill="{theme.emerald}">CAUSAL BLOCK SKIP</text>
+    visual = f'''    <text x="418" y="40" font-family="{FONT_MONO}" font-size="10.2" font-weight="700" letter-spacing="0.5" fill="{theme.emerald}">CAUSAL BLOCK SKIP</text>
 {chr(10).join(tile_elems)}
-    <line x1="418" y1="126" x2="554" y2="126" stroke="{theme.border}" stroke-width="0.85"/>
-    <rect x="418" y="135" width="64" height="24" rx="5.5" fill="{theme.emerald_soft}" stroke="{theme.emerald_border}" stroke-width="0.9"/>
-    <text x="450" y="150" text-anchor="middle" font-family="{FONT_MONO}" font-size="8.2" font-weight="700" fill="{theme.emerald}">O(N) SRAM</text>
-    <rect x="490" y="135" width="64" height="24" rx="5.5" fill="{stat_bg}" stroke="{theme.border}" stroke-width="0.9"/>
-    <text x="522" y="150" text-anchor="middle" font-family="{FONT_MONO}" font-size="8.2" font-weight="700" fill="{theme.ink}">144x RAM</text>'''
+    <line x1="418" y1="142" x2="556" y2="142" stroke="{theme.border}" stroke-width="0.85"/>
+    <rect x="418" y="154" width="66" height="30" rx="6" fill="{theme.emerald_soft}" stroke="{theme.emerald_border}" stroke-width="0.9"/>
+    <text x="451" y="172.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="10" font-weight="700" fill="{theme.emerald}">O(N) SRAM</text>
+    <rect x="490" y="154" width="66" height="30" rx="6" fill="{stat_bg}" stroke="{theme.border}" stroke-width="0.9"/>
+    <text x="523" y="172.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="10" font-weight="700" fill="{theme.ink}">144x RAM</text>'''
 
     return _render_project_card_shell(
         theme,
@@ -784,7 +784,7 @@ def render_card_flash_attention_svg(theme: ThemeTokens) -> str:
 
 
 def render_stack_matrix_svg(theme: ThemeTokens) -> str:
-    """Render the 1200x265 three-column Engineering Stack bento matrix."""
+    """Render the 1200x304 three-column Engineering Stack bento matrix."""
     is_dark = theme.name == "dark"
     col_bg = theme.inset if is_dark else theme.subpanel
     pill_bg = theme.card if is_dark else "#f8faf9"
@@ -823,50 +823,46 @@ def render_stack_matrix_svg(theme: ThemeTokens) -> str:
     ]
 
     col_w = 368
-    col_h = 184
+    col_h = 214
     col_gap = 20
     start_x = 28
-    col_y = 62
+    col_y = 66
 
     col_svgs: list[str] = []
     for c_idx, (title, tag, accent, rows) in enumerate(columns):
         cx = start_x + c_idx * (col_w + col_gap)
         row_elems: list[str] = []
         for r_idx, row_tags in enumerate(rows):
-            ry = col_y + 52 + r_idx * 39
-            px = cx + 18
-            for t_idx, item in enumerate(row_tags):
-                pw = max(62, int(len(item) * 6.8 + 24))
-                is_lead = r_idx == 0 and t_idx == 0
-                bg = theme.emerald_soft if (is_lead and c_idx == 0) else pill_bg
-                stroke = theme.emerald_border if (is_lead and c_idx == 0) else theme.border
-                txt_col = theme.emerald if (is_lead and c_idx == 0) else theme.ink
+            ry = col_y + 62 + r_idx * 48
+            px = cx + 16
+            for item in row_tags:
+                pw = max(54, int(len(item) * 7.6 + 20))
                 row_elems.append(
-                    f'    <rect x="{px}" y="{ry}" width="{pw}" height="28" rx="8" '
-                    f'fill="{bg}" stroke="{stroke}" stroke-width="0.95"/>\n'
-                    f'    <text x="{px + pw / 2:.1f}" y="{ry + 18:.1f}" text-anchor="middle" '
-                    f'font-family="{FONT_MONO}" font-size="10.5" font-weight="600" '
-                    f'fill="{txt_col}">{_xml_text(item)}</text>'
+                    f'    <rect x="{px}" y="{ry}" width="{pw}" height="34" rx="8" '
+                    f'fill="{pill_bg}" stroke="{theme.border}" stroke-width="0.95"/>\n'
+                    f'    <text x="{px + pw / 2:.1f}" y="{ry + 21.5:.1f}" text-anchor="middle" '
+                    f'font-family="{FONT_MONO}" font-size="12.5" font-weight="600" '
+                    f'fill="{theme.ink}">{_xml_text(item)}</text>'
                 )
                 px += pw + 8
 
         col_svgs.append(
             f'''  <g>
     <rect x="{cx}" y="{col_y}" width="{col_w}" height="{col_h}" rx="14" fill="{col_bg}" stroke="{theme.border}" stroke-width="1"/>
-    <rect x="{cx + 18}" y="{col_y + 18}" width="10" height="10" rx="3" fill="{accent}"/>
-    <text x="{cx + 36}" y="{col_y + 27.5}" font-family="{FONT_SANS}" font-size="14" font-weight="700" fill="{theme.ink}">{_xml_text(title)}</text>
-    <text x="{cx + col_w - 18}" y="{col_y + 27}" text-anchor="end" font-family="{FONT_MONO}" font-size="9.5" font-weight="700" letter-spacing="0.6" fill="{accent}">{tag}</text>
-    <line x1="{cx + 18}" y1="{col_y + 40}" x2="{cx + col_w - 18}" y2="{col_y + 40}" stroke="{theme.border}" stroke-width="0.8"/>
+    <rect x="{cx + 16}" y="{col_y + 20}" width="11" height="11" rx="3" fill="{accent}"/>
+    <text x="{cx + 35}" y="{col_y + 30.5}" font-family="{FONT_SANS}" font-size="16" font-weight="700" fill="{theme.ink}">{_xml_text(title)}</text>
+    <text x="{cx + col_w - 16}" y="{col_y + 30}" text-anchor="end" font-family="{FONT_MONO}" font-size="11" font-weight="700" letter-spacing="0.55" fill="{accent}">{tag}</text>
+    <line x1="{cx + 16}" y1="{col_y + 46}" x2="{cx + col_w - 16}" y2="{col_y + 46}" stroke="{theme.border}" stroke-width="0.8"/>
 {chr(10).join(row_elems)}
   </g>'''
         )
 
     svg = f'''<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 265" width="1200" height="265" role="img" aria-label="Engineering Stack Bento Matrix">
-  <rect x="1" y="1" width="1198" height="263" rx="18" fill="{theme.card}" stroke="{theme.border}" stroke-width="1.2"/>
-  <text x="28" y="31" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="{theme.emerald}">{_xml_text("ENGINEERING STACK \u00b7 CORE CAPABILITIES & TOOLING")}</text>
-  <text x="1172" y="31" text-anchor="end" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{theme.muted}">{_xml_text("PYTORCH \u00b7 TRITON \u00b7 PYTHON 3.12")}</text>
-  <line x1="28" y1="45" x2="1172" y2="45" stroke="{theme.border}" stroke-width="0.9"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 304" width="1200" height="304" role="img" aria-label="Engineering Stack Bento Matrix">
+  <rect x="1" y="1" width="1198" height="302" rx="18" fill="{theme.card}" stroke="{theme.border}" stroke-width="1.2"/>
+  <text x="28" y="34" font-family="{FONT_MONO}" font-size="12" font-weight="700" letter-spacing="0.8" fill="{theme.emerald}">{_xml_text("ENGINEERING STACK \u00b7 CORE CAPABILITIES & TOOLING")}</text>
+  <text x="1172" y="34" text-anchor="end" font-family="{FONT_MONO}" font-size="11.5" font-weight="600" fill="{theme.muted}">{_xml_text("PYTORCH \u00b7 TRITON \u00b7 PYTHON 3.12")}</text>
+  <line x1="28" y1="50" x2="1172" y2="50" stroke="{theme.border}" stroke-width="0.9"/>
 
 {chr(10).join(col_svgs)}
 </svg>
@@ -875,10 +871,10 @@ def render_stack_matrix_svg(theme: ThemeTokens) -> str:
 
 
 def render_footer_svg(theme: ThemeTokens) -> str:
-    """Render the 1200x104 studio closing footer SVG."""
+    """Render the 1200x118 studio closing footer SVG."""
     glow_op = "0.18" if theme.name == "dark" else "0.11"
     svg = f'''<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 104" width="1200" height="104" role="img" aria-label="Studio Closing Footer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 118" width="1200" height="118" role="img" aria-label="Studio Closing Footer">
   <defs>
     <pattern id="footerDotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="{theme.dot}" opacity="0.68"/>
@@ -888,26 +884,26 @@ def render_footer_svg(theme: ThemeTokens) -> str:
       <stop offset="100%" stop-color="{theme.emerald}" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="footerClip">
-      <rect x="1" y="1" width="1198" height="102" rx="16"/>
+      <rect x="1" y="1" width="1198" height="116" rx="16"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#footerClip)">
-    <rect x="0" y="0" width="1200" height="104" fill="{theme.card}"/>
-    <rect x="0" y="0" width="1200" height="104" fill="url(#footerDotGrid)"/>
-    <rect x="0" y="0" width="1200" height="104" fill="url(#footerGlow)"/>
+    <rect x="0" y="0" width="1200" height="118" fill="{theme.card}"/>
+    <rect x="0" y="0" width="1200" height="118" fill="url(#footerDotGrid)"/>
+    <rect x="0" y="0" width="1200" height="118" fill="url(#footerGlow)"/>
 
-    <circle cx="38" cy="52" r="8.5" fill="{theme.emerald}" opacity="0.22"/>
-    <circle cx="38" cy="52" r="4.2" fill="{theme.emerald}"/>
+    <circle cx="38" cy="59" r="9" fill="{theme.emerald}" opacity="0.22"/>
+    <circle cx="38" cy="59" r="4.5" fill="{theme.emerald}"/>
 
-    <text x="58" y="47" font-family="{FONT_MONO}" font-size="12" font-weight="700" fill="{theme.ink}">{_xml_text("First-principles implementations \u00b7 Deterministic benchmarks \u00b7 Verified CI")}</text>
-    <text x="58" y="69" font-family="{FONT_SANS}" font-size="12.5" font-weight="400" fill="{theme.secondary}">Reproducible ML systems, rigorous LLM evaluation, and clean production engineering.</text>
+    <text x="58" y="51" font-family="{FONT_MONO}" font-size="14" font-weight="700" fill="{theme.ink}">{_xml_text("First-principles implementations \u00b7 Deterministic benchmarks \u00b7 Verified CI")}</text>
+    <text x="58" y="77" font-family="{FONT_SANS}" font-size="14.5" font-weight="400" fill="{theme.secondary}">Reproducible ML systems, rigorous LLM evaluation, and clean production engineering.</text>
 
-    <rect x="836" y="34" width="334" height="36" rx="10" fill="{theme.emerald_soft}" stroke="{theme.emerald_border}" stroke-width="1"/>
-    <text x="1003" y="56" text-anchor="middle" font-family="{FONT_MONO}" font-size="11.2" font-weight="700" fill="{theme.emerald}">{_xml_text("Open to AI & ML Engineer roles \u00b7 London / UK")}</text>
+    <rect x="894" y="38" width="276" height="42" rx="11" fill="{theme.emerald_soft}" stroke="{theme.emerald_border}" stroke-width="1"/>
+    <text x="1032" y="63.5" text-anchor="middle" font-family="{FONT_MONO}" font-size="13" font-weight="700" fill="{theme.emerald}">{_xml_text("Open to AI & ML Engineer roles")}</text>
   </g>
 
-  <rect x="1" y="1" width="1198" height="102" rx="16" fill="none" stroke="{theme.border}" stroke-width="1.2"/>
+  <rect x="1" y="1" width="1198" height="116" rx="16" fill="none" stroke="{theme.border}" stroke-width="1.2"/>
 </svg>
 '''
     return _ensure_pure_ascii_svg(svg, f"footer-{theme.name}")
