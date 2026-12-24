@@ -114,7 +114,7 @@ ASSET_BASENAMES: tuple[str, ...] = (
     "card-afim",
     "card-rag",
     "card-facegen",
-    "card-lab",
+    "card-flash-attention",
     "stack-matrix",
     "footer",
 )
@@ -611,7 +611,7 @@ def render_card_afim_svg(theme: ThemeTokens) -> str:
 
 
 def render_card_rag_svg(theme: ThemeTokens) -> str:
-    """Render Card 2: RAG From Scratch (Retrieve -> Verify -> Cite)."""
+    """Render Card 2: RAG From Scratch (ChromaDB -> MiniLM-SQuAD2 -> Cited)."""
     box_fill = theme.card if theme.name == "dark" else "#f8faf9"
     visual = f'''    <text x="418" y="38" font-family="{FONT_MONO}" font-size="8.5" font-weight="700" letter-spacing="0.6" fill="{theme.muted}">GROUNDED PIPELINE</text>
 
@@ -619,7 +619,7 @@ def render_card_rag_svg(theme: ThemeTokens) -> str:
     <rect x="418" y="48" width="136" height="28" rx="6" fill="{box_fill}" stroke="{theme.border}" stroke-width="0.9"/>
     <circle cx="430" cy="62" r="3" fill="{theme.blue}"/>
     <text x="439" y="65.5" font-family="{FONT_SANS}" font-size="10.2" font-weight="700" fill="{theme.ink}">1. Retrieve</text>
-    <text x="546" y="65" text-anchor="end" font-family="{FONT_MONO}" font-size="8.2" fill="{theme.blue}">top-k</text>
+    <text x="546" y="65" text-anchor="end" font-family="{FONT_MONO}" font-size="8.2" fill="{theme.blue}">chroma</text>
 
     <line x1="486" y1="76" x2="486" y2="88" stroke="{theme.blue}" stroke-width="1.3"/>
     <polygon points="483,86 489,86 486,90" fill="{theme.blue}"/>
@@ -628,15 +628,15 @@ def render_card_rag_svg(theme: ThemeTokens) -> str:
     <rect x="418" y="91" width="136" height="28" rx="6" fill="{box_fill}" stroke="{theme.border}" stroke-width="0.9"/>
     <circle cx="430" cy="105" r="3" fill="{theme.cyan}"/>
     <text x="439" y="108.5" font-family="{FONT_SANS}" font-size="10.2" font-weight="700" fill="{theme.ink}">2. Verify</text>
-    <text x="546" y="108" text-anchor="end" font-family="{FONT_MONO}" font-size="8.2" fill="{theme.cyan}">claim</text>
+    <text x="546" y="108" text-anchor="end" font-family="{FONT_MONO}" font-size="8.2" fill="{theme.cyan}">minilm</text>
 
     <line x1="486" y1="119" x2="486" y2="131" stroke="{theme.emerald}" stroke-width="1.3"/>
     <polygon points="483,129 489,129 486,133" fill="{theme.emerald}"/>
 
-    <!-- Step 3: Cite -->
+    <!-- Step 3: Cite & Abstain -->
     <rect x="418" y="134" width="136" height="28" rx="6" fill="{theme.emerald_soft}" stroke="{theme.emerald_border}" stroke-width="0.95"/>
     <circle cx="430" cy="148" r="3" fill="{theme.emerald}"/>
-    <text x="439" y="151.5" font-family="{FONT_SANS}" font-size="10.2" font-weight="700" fill="{theme.emerald}">3. Cite [1]</text>
+    <text x="439" y="151.5" font-family="{FONT_SANS}" font-size="10.2" font-weight="700" fill="{theme.emerald}">3. Cite 6/6</text>
     <path d="M 536 148 L 539 151 L 545 144.5" fill="none" stroke="{theme.emerald}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>'''
 
     return _render_project_card_shell(
@@ -646,11 +646,11 @@ def render_card_rag_svg(theme: ThemeTokens) -> str:
         eyebrow="LLM ENGINEERING \u00b7 GROUNDING",
         title="RAG From Scratch",
         desc_lines=(
-            "Retrieval-augmented question answering",
-            "built from scratch with cited,",
-            "source-checked answers.",
+            "Grounded QA with ChromaDB retrieval,",
+            "MiniLM-SQuAD2 verification, span citations,",
+            "and fail-closed abstention.",
         ),
-        tags=("Python", "RAG", "Source Verification"),
+        tags=("ChromaDB", "MiniLM", "4/4 Eval", "6/6 Cited"),
         footer_left="rag-from-scratch",
         footer_right="View repository \u2192",
         accent=theme.blue,
@@ -724,61 +724,59 @@ def render_card_facegen_svg(theme: ThemeTokens) -> str:
     )
 
 
-def render_card_lab_svg(theme: ThemeTokens) -> str:
-    """Render Card 4: From-Scratch ML Systems Lab (Tiled Matrix & Straight Flow)."""
-    # Top half: 4x4 tiled SRAM matrix block grid with highlighted active emerald tile
+def render_card_flash_attention_svg(theme: ThemeTokens) -> str:
+    """Render Card 4: FlashAttention From Scratch (4x4 Causal Block-Skip Grid)."""
+    is_dark = theme.name == "dark"
+    stat_bg = theme.card if is_dark else "#f8faf9"
+    skip_fill = "#1f1f1f" if is_dark else "#f1f5f3"
+
+    # 4x4 causal block-skip tile grid centered inside right inset (x=404..568, y=20..172)
     tile_elems: list[str] = []
-    for row in range(3):
-        for col in range(6):
-            tx = 420 + col * 22
-            ty = 48 + row * 16
-            active = (row == 1 and col in (2, 3)) or (row == 0 and col == 2)
-            fill = theme.emerald if active else theme.border
-            op = "0.85" if active else ("0.55" if theme.name == "dark" else "0.75")
-            tile_elems.append(
-                f'    <rect x="{tx}" y="{ty}" width="18" height="12" rx="2.5" fill="{fill}" opacity="{op}"/>'
-            )
+    for row in range(4):
+        for col in range(4):
+            tx = 425 + col * 32
+            ty = 48 + row * 18
+            if row > col:
+                # Full active lower-triangle causal tile
+                tile_elems.append(
+                    f'    <rect x="{tx}" y="{ty}" width="26" height="14" rx="3" '
+                    f'fill="{theme.emerald}" opacity="0.88"/>'
+                )
+            elif row == col:
+                # Diagonal partial causal masked tile
+                tile_elems.append(
+                    f'    <rect x="{tx}" y="{ty}" width="26" height="14" rx="3" '
+                    f'fill="{theme.amber}" opacity="0.88"/>'
+                )
+            else:
+                # Skipped upper-triangle block
+                tile_elems.append(
+                    f'    <rect x="{tx}" y="{ty}" width="26" height="14" rx="3" '
+                    f'fill="{skip_fill}" stroke="{theme.border}" stroke-width="0.9" '
+                    f'stroke-dasharray="2.5 2"/>'
+                )
 
-    # Bottom half: straight 2-RF flow rays from blue noise points to emerald data curve
-    ray_elems: list[str] = []
-    pairs = (
-        (426, 118, 544, 114),
-        (430, 128, 548, 125),
-        (424, 139, 546, 138),
-        (432, 150, 542, 151),
-        (427, 159, 536, 160),
-    )
-    for x0, y0, x1, y1 in pairs:
-        ray_elems.append(
-            f'    <line x1="{x0}" y1="{y0}" x2="{x1}" y2="{y1}" '
-            f'stroke="{theme.emerald}" stroke-width="1.35" opacity="0.72" stroke-linecap="round"/>'
-        )
-        ray_elems.append(
-            f'    <circle cx="{x0}" cy="{y0}" r="2.3" fill="{theme.blue}"/>'
-        )
-        ray_elems.append(
-            f'    <circle cx="{x1}" cy="{y1}" r="2.5" fill="{theme.emerald}"/>'
-        )
-
-    visual = f'''    <text x="418" y="38" font-family="{FONT_MONO}" font-size="8.5" font-weight="700" letter-spacing="0.6" fill="{theme.emerald}">SRAM TILES + 2-RF FLOW</text>
+    visual = f'''    <text x="418" y="38" font-family="{FONT_MONO}" font-size="8.5" font-weight="700" letter-spacing="0.6" fill="{theme.emerald}">CAUSAL BLOCK SKIP</text>
 {chr(10).join(tile_elems)}
-    <line x1="418" y1="103" x2="554" y2="103" stroke="{theme.border}" stroke-width="0.8"/>
-{chr(10).join(ray_elems)}'''
+    <line x1="418" y1="126" x2="554" y2="126" stroke="{theme.border}" stroke-width="0.85"/>
+    <rect x="418" y="135" width="64" height="24" rx="5.5" fill="{theme.emerald_soft}" stroke="{theme.emerald_border}" stroke-width="0.9"/>
+    <text x="450" y="150" text-anchor="middle" font-family="{FONT_MONO}" font-size="8.2" font-weight="700" fill="{theme.emerald}">O(N) SRAM</text>
+    <rect x="490" y="135" width="64" height="24" rx="5.5" fill="{stat_bg}" stroke="{theme.border}" stroke-width="0.9"/>
+    <text x="522" y="150" text-anchor="middle" font-family="{FONT_MONO}" font-size="8.2" font-weight="700" fill="{theme.ink}">144x RAM</text>'''
 
     return _render_project_card_shell(
         theme,
-        card_id="cardLab",
-        aria_label="From-Scratch ML Systems Lab Card",
-        eyebrow="FROM-SCRATCH LAB \u00b7 STAGED REVIEW",
-        title="ML Systems Lab",
+        card_id="cardFlashAttention",
+        aria_label="FlashAttention From Scratch Project Card",
+        eyebrow="ML SYSTEMS \u00b7 GPU KERNELS",
+        title="FlashAttention From Scratch",
         desc_lines=(
-            "First-principles builds across FlashAttention,",
-            "Triton GEMM, ZeRO/FSDP, Diffusion & Rectified",
-            "Flow, and SAEs.",
+            "Online softmax, O(N) tiled forward/backward,",
+            "causal skip & Triton kernel.",
         ),
-        tags=("PyTorch", "Triton", "Benchmarks"),
-        footer_left="In Staged Review \u00b7 Private Builds",
-        footer_right="Browse repositories \u2192",
+        tags=("PyTorch", "Triton", "144.0x RAM", "7.20x HBM"),
+        footer_left="flash-attention-from-scratch",
+        footer_right="View repository \u2192",
         accent=theme.emerald,
         visual_svg=visual,
         featured=True,
@@ -921,7 +919,7 @@ RENDERERS = {
     "card-afim": render_card_afim_svg,
     "card-rag": render_card_rag_svg,
     "card-facegen": render_card_facegen_svg,
-    "card-lab": render_card_lab_svg,
+    "card-flash-attention": render_card_flash_attention_svg,
     "stack-matrix": render_stack_matrix_svg,
     "footer": render_footer_svg,
 }

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 235" width="590" height="235" role="img" aria-label="FlashAttention From Scratch Project Card">
+  <defs>
+    <radialGradient id="cardFlashAttentionGlow" cx="92%" cy="10%" r="58%">
+      <stop offset="0%" stop-color="#00753e" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#00753e" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardFlashAttentionClip">
+      <rect x="1" y="1" width="588" height="233" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardFlashAttentionClip)">
+    <rect x="0" y="0" width="590" height="235" fill="#edf8f0"/>
+    <rect x="0" y="0" width="590" height="235" fill="url(#cardFlashAttentionGlow)"/>
+
+    <!-- Left Content Column -->
+    <circle cx="28" cy="25.5" r="3.4" fill="#00753e"/>
+    <text x="40" y="29" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" letter-spacing="0.75" fill="#00753e">ML SYSTEMS &#183; GPU KERNELS</text>
+
+    <text x="24" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.45" fill="#171717">FlashAttention From Scratch</text>
+
+    <text x="24" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#525252">Online softmax, O(N) tiled forward/backward,</text>
+    <text x="24" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#525252">causal skip &amp; Triton kernel.</text>
+
+    <!-- Tag Pills -->
+  <rect x="24" y="142" width="67" height="24" rx="6" fill="#e3f8eb" stroke="#a4d8b9" stroke-width="0.95"/>
+  <text x="57.5" y="157.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#00753e">PyTorch</text>
+  <rect x="99" y="142" width="61" height="24" rx="6" fill="#ffffff" stroke="#e5e7eb" stroke-width="0.95"/>
+  <text x="129.5" y="157.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#525252">Triton</text>
+  <rect x="168" y="142" width="87" height="24" rx="6" fill="#ffffff" stroke="#e5e7eb" stroke-width="0.95"/>
+  <text x="211.5" y="157.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#525252">144.0x RAM</text>
+  <rect x="263" y="142" width="80" height="24" rx="6" fill="#ffffff" stroke="#e5e7eb" stroke-width="0.95"/>
+  <text x="303.0" y="157.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#525252">7.20x HBM</text>
+
+    <!-- Right Bespoke Mini-Visual Inset -->
+    <rect x="404" y="20" width="164" height="152" rx="12" fill="#ffffff" stroke="#a4d8b9" stroke-width="1"/>
+    <text x="418" y="38" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" font-weight="700" letter-spacing="0.6" fill="#00753e">CAUSAL BLOCK SKIP</text>
+    <rect x="425" y="48" width="26" height="14" rx="3" fill="#d97706" opacity="0.88"/>
+    <rect x="457" y="48" width="26" height="14" rx="3" fill="#f1f5f3" stroke="#e5e7eb" stroke-width="0.9" stroke-dasharray="2.5 2"/>
+    <rect x="489" y="48" width="26" height="14" rx="3" fill="#f1f5f3" stroke="#e5e7eb" stroke-width="0.9" stroke-dasharray="2.5 2"/>
+    <rect x="521" y="48" width="26" height="14" rx="3" fill="#f1f5f3" stroke="#e5e7eb" stroke-width="0.9" stroke-dasharray="2.5 2"/>
+    <rect x="425" y="66" width="26" height="14" rx="3" fill="#00753e" opacity="0.88"/>
+    <rect x="457" y="66" width="26" height="14" rx="3" fill="#d97706" opacity="0.88"/>
+    <rect x="489" y="66" width="26" height="14" rx="3" fill="#f1f5f3" stroke="#e5e7eb" stroke-width="0.9" stroke-dasharray="2.5 2"/>
+    <rect x="521" y="66" width="26" height="14" rx="3" fill="#f1f5f3" stroke="#e5e7eb" stroke-width="0.9" stroke-dasharray="2.5 2"/>
+    <rect x="425" y="84" width="26" height="14" rx="3" fill="#00753e" opacity="0.88"/>
+    <rect x="457" y="84" width="26" height="14" rx="3" fill="#00753e" opacity="0.88"/>
+    <rect x="489" y="84" width="26" height="14" rx="3" fill="#d97706" opacity="0.88"/>
+    <rect x="521" y="84" width="26" height="14" rx="3" fill="#f1f5f3" stroke="#e5e7eb" stroke-width="0.9" stroke-dasharray="2.5 2"/>
+    <rect x="425" y="102" width="26" height="14" rx="3" fill="#00753e" opacity="0.88"/>
+    <rect x="457" y="102" width="26" height="14" rx="3" fill="#00753e" opacity="0.88"/>
+    <rect x="489" y="102" width="26" height="14" rx="3" fill="#00753e" opacity="0.88"/>
+    <rect x="521" y="102" width="26" height="14" rx="3" fill="#d97706" opacity="0.88"/>
+    <line x1="418" y1="126" x2="554" y2="126" stroke="#e5e7eb" stroke-width="0.85"/>
+    <rect x="418" y="135" width="64" height="24" rx="5.5" fill="#e3f8eb" stroke="#a4d8b9" stroke-width="0.9"/>
+    <text x="450" y="150" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" font-weight="700" fill="#00753e">O(N) SRAM</text>
+    <rect x="490" y="135" width="64" height="24" rx="5.5" fill="#f8faf9" stroke="#e5e7eb" stroke-width="0.9"/>
+    <text x="522" y="150" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" font-weight="700" fill="#171717">144x RAM</text>
+
+    <!-- Bottom Footer Bar -->
+    <line x1="24" y1="188" x2="566" y2="188" stroke="#e5e7eb" stroke-width="0.9"/>
+    <text x="24" y="213" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="500" fill="#737373">flash-attention-from-scratch</text>
+    <text x="566" y="213" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#00753e">View repository &#8594;</text>
+  </g>
+
+  <rect x="1" y="1" width="588" height="233" rx="16" fill="none" stroke="#a4d8b9" stroke-width="1.35"/>
+</svg>

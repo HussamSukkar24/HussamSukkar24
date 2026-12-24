@@ -55,11 +55,11 @@
       </a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/HussamSukkar24?tab=repositories">
+      <a href="https://github.com/HussamSukkar24/flash-attention-from-scratch">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-lab-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/card-lab-light.svg" />
-          <img alt="From-Scratch ML Systems Lab" src="assets/card-lab-dark.svg" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-flash-attention-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-flash-attention-light.svg" />
+          <img alt="FlashAttention From Scratch" src="assets/card-flash-attention-dark.svg" width="100%" />
         </picture>
       </a>
     </td>

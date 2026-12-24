@@ -20,17 +20,19 @@
 
     <text x="24" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.45" fill="#171717">RAG From Scratch</text>
 
-    <text x="24" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#525252">Retrieval-augmented question answering</text>
-    <text x="24" y="113" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#525252">built from scratch with cited,</text>
-    <text x="24" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#525252">source-checked answers.</text>
+    <text x="24" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#525252">Grounded QA with ChromaDB retrieval,</text>
+    <text x="24" y="113" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#525252">MiniLM-SQuAD2 verification, span citations,</text>
+    <text x="24" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#525252">and fail-closed abstention.</text>
 
     <!-- Tag Pills -->
-  <rect x="24" y="148" width="61" height="24" rx="6" fill="#ffffff" stroke="#e5e7eb" stroke-width="0.95"/>
-  <text x="54.5" y="163.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#525252">Python</text>
-  <rect x="93" y="148" width="56" height="24" rx="6" fill="#ffffff" stroke="#e5e7eb" stroke-width="0.95"/>
-  <text x="121.0" y="163.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#525252">RAG</text>
-  <rect x="157" y="148" width="145" height="24" rx="6" fill="#ffffff" stroke="#e5e7eb" stroke-width="0.95"/>
-  <text x="229.5" y="163.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#525252">Source Verification</text>
+  <rect x="24" y="148" width="74" height="24" rx="6" fill="#ffffff" stroke="#e5e7eb" stroke-width="0.95"/>
+  <text x="61.0" y="163.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#525252">ChromaDB</text>
+  <rect x="106" y="148" width="61" height="24" rx="6" fill="#ffffff" stroke="#e5e7eb" stroke-width="0.95"/>
+  <text x="136.5" y="163.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#525252">MiniLM</text>
+  <rect x="175" y="148" width="74" height="24" rx="6" fill="#ffffff" stroke="#e5e7eb" stroke-width="0.95"/>
+  <text x="212.0" y="163.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#525252">4/4 Eval</text>
+  <rect x="257" y="148" width="80" height="24" rx="6" fill="#ffffff" stroke="#e5e7eb" stroke-width="0.95"/>
+  <text x="297.0" y="163.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#525252">6/6 Cited</text>
 
     <!-- Right Bespoke Mini-Visual Inset -->
     <rect x="404" y="20" width="164" height="152" rx="12" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
@@ -40,7 +42,7 @@
     <rect x="418" y="48" width="136" height="28" rx="6" fill="#f8faf9" stroke="#e5e7eb" stroke-width="0.9"/>
     <circle cx="430" cy="62" r="3" fill="#2563eb"/>
     <text x="439" y="65.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#171717">1. Retrieve</text>
-    <text x="546" y="65" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" fill="#2563eb">top-k</text>
+    <text x="546" y="65" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" fill="#2563eb">chroma</text>
 
     <line x1="486" y1="76" x2="486" y2="88" stroke="#2563eb" stroke-width="1.3"/>
     <polygon points="483,86 489,86 486,90" fill="#2563eb"/>
@@ -49,15 +51,15 @@
     <rect x="418" y="91" width="136" height="28" rx="6" fill="#f8faf9" stroke="#e5e7eb" stroke-width="0.9"/>
     <circle cx="430" cy="105" r="3" fill="#0891b2"/>
     <text x="439" y="108.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#171717">2. Verify</text>
-    <text x="546" y="108" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" fill="#0891b2">claim</text>
+    <text x="546" y="108" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" fill="#0891b2">minilm</text>
 
     <line x1="486" y1="119" x2="486" y2="131" stroke="#00753e" stroke-width="1.3"/>
     <polygon points="483,129 489,129 486,133" fill="#00753e"/>
 
-    <!-- Step 3: Cite -->
+    <!-- Step 3: Cite & Abstain -->
     <rect x="418" y="134" width="136" height="28" rx="6" fill="#e3f8eb" stroke="#a4d8b9" stroke-width="0.95"/>
     <circle cx="430" cy="148" r="3" fill="#00753e"/>
-    <text x="439" y="151.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#00753e">3. Cite [1]</text>
+    <text x="439" y="151.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#00753e">3. Cite 6/6</text>
     <path d="M 536 148 L 539 151 L 545 144.5" fill="none" stroke="#00753e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 
     <!-- Bottom Footer Bar -->

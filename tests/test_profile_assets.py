@@ -20,7 +20,7 @@ EXPECTED_DIMENSIONS: dict[str, tuple[str, str]] = {
     "card-afim": ("590", "235"),
     "card-rag": ("590", "235"),
     "card-facegen": ("590", "235"),
-    "card-lab": ("590", "235"),
+    "card-flash-attention": ("590", "235"),
     "stack-matrix": ("1200", "265"),
     "footer": ("1200", "104"),
 }
@@ -28,7 +28,7 @@ EXPECTED_DIMENSIONS: dict[str, tuple[str, str]] = {
 ALLOWED_EXTERNAL_URLS = {
     "https://www.linkedin.com/in/hussamsukkar/",
     "https://github.com/HussamSukkar24",
-    "https://github.com/HussamSukkar24?tab=repositories",
+    "https://github.com/HussamSukkar24/flash-attention-from-scratch",
     "https://github.com/HussamSukkar24/afim-benchmark-replication",
     "https://github.com/HussamSukkar24/rag-from-scratch",
     "https://github.com/HussamSukkar24/AML-Group17-FaceGen",
